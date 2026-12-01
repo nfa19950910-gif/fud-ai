@@ -4200,6 +4200,8 @@ struct ProgressTabView: View {
     @Environment(FoodStore.self) private var foodStore
     @Environment(WeightStore.self) private var weightStore
     @Environment(BodyFatStore.self) private var bodyFatStore
+    @Environment(BodyCompositionStore.self) private var bodyCompositionStore
+    @Environment(BodyMeasurementStore.self) private var bodyMeasurementStore
     @Environment(ProfileStore.self) private var profileStore
     @Environment(StrengthWorkoutStore.self) private var strengthWorkoutStore
     @Environment(ImportedHealthWorkoutStore.self) private var importedHealthWorkoutStore
@@ -4212,9 +4214,11 @@ struct ProgressTabView: View {
     @State private var periodOffset = 0
     @State private var showLogWeight = false
     @State private var showLogBodyFat = false
+    @State private var showLogMuscleMass = false
     @State private var showGoalReached = false
     @State private var showAllWeights = false
     @State private var showAllBodyFat = false
+    @State private var showAllMuscleMass = false
     @State private var showWorkoutHistory = false
     @State private var showImportedHealthWorkoutHistory = false
     @State private var progressMetric: ProgressMetric = .weight
@@ -4265,6 +4269,14 @@ struct ProgressTabView: View {
         bodyFatStore.entries(in: timestampRange)
     }
 
+    private var filteredMuscleMassEntries: [BodyCompositionEntry] {
+        bodyCompositionStore.entries(in: timestampRange)
+    }
+
+    private var filteredBodyMeasurements: [BodyMeasurement] {
+        bodyMeasurementStore.entries.filter { timestampRange.contains($0.date) }
+    }
+
     private var workoutCalorieSessions: [StrengthWorkoutSession] {
         strengthWorkoutStore.completedSessions.filter {
             WorkoutBurnAggregation.isReliable($0.caloriesBurned)
@@ -4284,7 +4296,10 @@ struct ProgressTabView: View {
             bodyFatAvailable: showsBodyFatSection,
             workoutBurnAvailable: !workoutCalorieSessions.isEmpty,
             importedWorkoutsAvailable: !importedHealthWorkouts.isEmpty,
-            stepsAvailable: healthKitEnabled
+            stepsAvailable: healthKitEnabled,
+            muscleMassAvailable: showsMuscleMassSection,
+            waistAvailable: hasWaistMeasurements,
+            hipsAvailable: hasHipMeasurements
         )
     }
 
@@ -4301,6 +4316,21 @@ struct ProgressTabView: View {
         !bodyFatStore.entries.isEmpty
             || userProfile.bodyFatPercentage != nil
             || userProfile.goalBodyFatPercentage != nil
+    }
+
+    /// Muscle Mass rides along with the body-fat tracker: anyone logging body
+    /// composition (the smart-scale crowd) gets the segment — and its first-log
+    /// empty state — without a separate opt-in or profile field.
+    private var showsMuscleMassSection: Bool {
+        showsBodyFatSection || !bodyCompositionStore.entries.isEmpty
+    }
+
+    private var hasWaistMeasurements: Bool {
+        bodyMeasurementStore.entries.contains { $0.waistCm != nil }
+    }
+
+    private var hasHipMeasurements: Bool {
+        bodyMeasurementStore.entries.contains { $0.hipsCm != nil }
     }
 
     var body: some View {
@@ -4358,6 +4388,26 @@ struct ProgressTabView: View {
                                     ?? userProfile.bodyFatPercentage,
                                 onLogBodyFat: { showLogBodyFat = true }
                             )
+                        case .muscleMass:
+                            MuscleMassChartSection(
+                                entries: filteredMuscleMassEntries,
+                                currentMuscleMassKg: bodyCompositionStore.latestEntry?.muscleMassKg,
+                                onLogMuscleMass: { showLogMuscleMass = true }
+                            )
+                        case .waist:
+                            CircumferenceChartSection(
+                                title: "Waist",
+                                entries: filteredBodyMeasurements,
+                                site: .waist,
+                                emptyMessage: "No waist measurements in this range"
+                            )
+                        case .hips:
+                            CircumferenceChartSection(
+                                title: "Hips",
+                                entries: filteredBodyMeasurements,
+                                site: .hips,
+                                emptyMessage: "No hip measurements in this range"
+                            )
                         case .workouts:
                             if !workoutCalorieSessions.isEmpty {
                                 WorkoutBurnChartSection(
@@ -4393,6 +4443,16 @@ struct ProgressTabView: View {
                                     onTap: { showAllBodyFat = true }
                                 )
                             }
+                        case .muscleMass:
+                            if !bodyCompositionStore.entries.isEmpty {
+                                MuscleMassHistoryLink(
+                                    totalCount: bodyCompositionStore.entries.count,
+                                    onTap: { showAllMuscleMass = true }
+                                )
+                            }
+                        case .waist, .hips:
+                            // Circumference history lives in Settings → Body Measurements.
+                            EmptyView()
                         case .workouts:
                             if !workoutCalorieSessions.isEmpty {
                                 WorkoutHistoryLink(
@@ -4541,6 +4601,14 @@ struct ProgressTabView: View {
                     bodyFatStore.addEntry(BodyFatEntry(bodyFatFraction: fraction))
                 }
             }
+            .sheet(isPresented: $showLogMuscleMass) {
+                // Seed from the latest reading; before the first log, start the
+                // wheel at a neutral 25 kg — the user adjusts it from there.
+                let seed = bodyCompositionStore.latestEntry?.muscleMassKg ?? 25.0
+                LogMuscleMassSheet(currentMuscleMassKg: seed) { muscleMassKg, date in
+                    bodyCompositionStore.addEntry(BodyCompositionEntry(date: date, muscleMassKg: muscleMassKg))
+                }
+            }
             .alert("Congratulations!", isPresented: $showGoalReached) {
                 Button("Keep Going", role: .cancel) { }
             } message: {
@@ -4560,6 +4628,13 @@ struct ProgressTabView: View {
                 AllBodyFatHistoryView(
                     entries: bodyFatStore.entries.sorted { $0.date > $1.date },
                     onDelete: { entry in bodyFatStore.deleteEntry(entry) }
+                )
+            }
+            .sheet(isPresented: $showAllMuscleMass) {
+                AllMuscleMassHistoryView(
+                    entries: bodyCompositionStore.entries.sorted { $0.date > $1.date },
+                    useMetric: weightUnitRaw == "kg",
+                    onDelete: { entry in bodyCompositionStore.deleteEntry(entry) }
                 )
             }
             .sheet(isPresented: $showWorkoutHistory) {
