@@ -1,5 +1,6 @@
 import SwiftUI
 import UIKit
+import Charts
 
 /// Ephemeral logger state owned by the Workouts tab so switching between the
 /// library and logger does not discard the selected day.
@@ -2648,6 +2649,12 @@ private struct WorkoutLogExerciseHistorySheet: View {
     let history: [StrengthExerciseLiftDay]
     let onClose: () -> Void
 
+    /// Chronological chart series derived from the same days the list below
+    /// shows, so the curve and the rows always agree.
+    private var progressDays: [StrengthExerciseProgressDay] {
+        StrengthExerciseLiftHistory.progressDays(from: history)
+    }
+
     var body: some View {
         NavigationStack {
             List {
@@ -2656,6 +2663,11 @@ private struct WorkoutLogExerciseHistorySheet: View {
                         .listRowBackground(Color.clear)
                         .listRowSeparator(.hidden)
                 } else {
+                    if progressDays.count > 1 {
+                        WorkoutLogExerciseProgressChart(days: progressDays, weightUnit: weightUnit)
+                            .listRowBackground(Color.workoutPanel.opacity(0.24))
+                            .listRowSeparator(.hidden)
+                    }
                     ForEach(history) { day in
                         VStack(alignment: .leading, spacing: 6) {
                             Text(dayTitle(for: day.dateKey))
@@ -2693,6 +2705,150 @@ private struct WorkoutLogExerciseHistorySheet: View {
         if Calendar.current.isDateInYesterday(date) { return "Yesterday" }
         if Calendar.current.isDate(date, inSameDayAs: selectedDate) { return "Selected day" }
         return date.formatted(.dateTime.weekday(.wide).month(.abbreviated).day().year())
+    }
+}
+
+// MARK: - Exercise progress chart
+
+private enum WorkoutLogProgressMetric: String, CaseIterable, Identifiable {
+    case maxWeight
+    case estimatedOneRepMax
+    case volume
+
+    var id: String { rawValue }
+
+    var title: String {
+        switch self {
+        case .maxWeight: return String(localized: "Max Weight")
+        case .estimatedOneRepMax: return String(localized: "Est. 1RM")
+        case .volume: return String(localized: "Volume")
+        }
+    }
+
+    func kilograms(for day: StrengthExerciseProgressDay) -> Double {
+        switch self {
+        case .maxWeight: return day.maxWeightKg
+        case .estimatedOneRepMax: return day.estimatedOneRepMaxKg
+        case .volume: return day.totalVolumeKg
+        }
+    }
+}
+
+/// Progress curve at the top of the exercise history sheet, plotted with the
+/// same area + line treatment as the Progress tab's trend charts, in the
+/// workout diary's own colors. Values are stored in kilograms and converted
+/// to the sheet's display unit here.
+private struct WorkoutLogExerciseProgressChart: View {
+    let days: [StrengthExerciseProgressDay]
+    let weightUnit: WeightUnit
+    @State private var metric: WorkoutLogProgressMetric = .maxWeight
+
+    private func displayValue(for day: StrengthExerciseProgressDay) -> Double {
+        let kilograms = metric.kilograms(for: day)
+        return weightUnit == .kg ? kilograms : kilograms * 2.20462
+    }
+
+    private var yDomain: ClosedRange<Double> {
+        let values = days.map { displayValue(for: $0) }
+        guard let minValue = values.min(), let maxValue = values.max() else { return 0...100 }
+        let padding = max((maxValue - minValue) * 0.15, 1)
+        return max(0, minValue - padding)...(maxValue + padding)
+    }
+
+    /// Same span-based stride policy as the Progress tab's TrendXAxis.
+    private var xStrideDays: Int {
+        guard let first = days.first?.date, let last = days.last?.date else { return 1 }
+        let spanDays = max(1, Calendar.current.dateComponents([.day], from: first, to: last).day ?? 1)
+        if spanDays <= 8 { return 1 }
+        if spanDays <= 35 { return 5 }
+        if spanDays <= 100 { return 14 }
+        if spanDays <= 200 { return 30 }
+        return 60
+    }
+
+    private var latestText: String {
+        guard let latest = days.last else { return "" }
+        let amount = displayValue(for: latest)
+        let formatted = metric == .volume
+            ? amount.formatted(.number.precision(.fractionLength(0)))
+            : String(format: "%.1f", amount)
+        return "\(formatted) \(weightUnit.rawValue)"
+    }
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 10) {
+            HStack(alignment: .firstTextBaseline) {
+                Text("Progress")
+                    .font(.headline.weight(.semibold))
+                    .foregroundStyle(Color.workoutCharcoal)
+                Spacer()
+                Text(latestText)
+                    .font(.subheadline.weight(.bold))
+                    .foregroundStyle(Color.workoutAccent)
+            }
+
+            Picker("Progress metric", selection: $metric) {
+                ForEach(WorkoutLogProgressMetric.allCases) { option in
+                    Text(option.title).tag(option)
+                }
+            }
+            .pickerStyle(.segmented)
+
+            Chart {
+                ForEach(days) { day in
+                    AreaMark(
+                        x: .value("Date", day.date, unit: .day),
+                        yStart: .value("Visible range minimum", yDomain.lowerBound),
+                        yEnd: .value(metric.title, displayValue(for: day))
+                    )
+                    .foregroundStyle(
+                        LinearGradient(
+                            colors: [Color.workoutAccent.opacity(0.16), Color.workoutAccent.opacity(0.02)],
+                            startPoint: .top,
+                            endPoint: .bottom
+                        )
+                    )
+                    .interpolationMethod(.catmullRom)
+
+                    LineMark(
+                        x: .value("Date", day.date, unit: .day),
+                        y: .value(metric.title, displayValue(for: day))
+                    )
+                    .foregroundStyle(Color.workoutAccent)
+                    .interpolationMethod(.catmullRom)
+                    .lineStyle(StrokeStyle(lineWidth: 2.5, lineCap: .round, lineJoin: .round))
+
+                    if days.count <= 31 {
+                        PointMark(
+                            x: .value("Date", day.date, unit: .day),
+                            y: .value(metric.title, displayValue(for: day))
+                        )
+                        .foregroundStyle(Color.workoutAccent)
+                        .symbolSize(38)
+                    }
+                }
+            }
+            .chartYScale(domain: yDomain)
+            .chartXAxis {
+                AxisMarks(values: .stride(by: .day, count: xStrideDays)) { _ in
+                    AxisGridLine(stroke: StrokeStyle(lineWidth: 0.6, dash: [3, 4]))
+                        .foregroundStyle(Color.primary.opacity(0.11))
+                    AxisValueLabel(format: .dateTime.month(.abbreviated).day())
+                        .foregroundStyle(Color.secondary)
+                }
+            }
+            .chartYAxis {
+                AxisMarks(position: .trailing, values: .automatic(desiredCount: 5)) {
+                    AxisGridLine(stroke: StrokeStyle(lineWidth: 0.6))
+                        .foregroundStyle(Color.primary.opacity(0.10))
+                    AxisValueLabel()
+                        .foregroundStyle(Color.secondary)
+                }
+            }
+            .frame(height: 170)
+            .clipped()
+        }
+        .padding(.vertical, 6)
     }
 }
 

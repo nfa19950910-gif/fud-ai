@@ -220,7 +220,7 @@ struct GeminiService {
     """
 
     private static var nutrientUnitsInstruction: String {
-        foodNutrientInstruction(includingAminoAcids: AminoAcidSettings.isEnabled) + foodNameLanguageInstruction
+        foodNutrientInstruction(includingAminoAcids: AminoAcidSettings.isEnabled) + foodNameLanguageInstruction + taiwanFoodContextInstruction
     }
 
     /// When the app itself runs in Traditional Chinese (Taiwan), ask the model to name foods
@@ -231,6 +231,27 @@ struct GeminiService {
         let preferred = Bundle.main.preferredLocalizations.first ?? Locale.current.identifier
         guard preferred.hasPrefix("zh-Hant") else { return "" }
         return "\nWrite the food \"name\" and ingredient names in Traditional Chinese as used in Taiwan (繁體中文，台灣用語). Keep the JSON keys and structure exactly as specified."
+    }
+
+    /// Taiwan portion context, appended only when the app runs in Traditional
+    /// Chinese (Taiwan) — the same gate as `foodNameLanguageInstruction`, so
+    /// every other language's prompts stay exactly as before. It gives the
+    /// model the typical real-world portions of common Taiwanese foods, which
+    /// generic serving-size guesses tend to under- or over-estimate.
+    private static var taiwanFoodContextInstruction: String {
+        let preferred = Bundle.main.preferredLocalizations.first ?? Locale.current.identifier
+        guard preferred.hasPrefix("zh-Hant") else { return "" }
+        return """
+
+        Taiwan portion context: this user eats in Taiwan. When a food matches a Taiwanese dish, estimate calories and macros from these typical real-world portions instead of generic serving sizes:
+        - Bento (便當): a partitioned box of white rice (about 200 g cooked) with one main — fried chicken leg (雞腿), pork chop (排骨), or braised pork belly (控肉) — plus about three small sides (vegetables, egg, tofu) and often half a braised egg. Estimate the whole box, not just the main.
+        - Braised pork rice (滷肉飯): a bowl of rice (about 200 g) covered in fatty minced-pork braise; the sauce soaks into the rice, so it is calorie-dense for its size (roughly 550–700 kcal). Braised pork belly rice (控肉飯) is similar but with a whole slab of pork belly.
+        - Beef noodle soup (牛肉麵): a large bowl of wheat noodles with several chunks of braised beef in broth. Count the noodles and beef; treat the broth mainly as sodium unless it was all drunk.
+        - Salt-and-pepper fried chicken (鹽酥雞): bite-size deep-fried battered chicken pieces, usually one paper bag of about 200–300 g including fried basil; the frying oil makes it high in fat.
+        - Oyster omelette (蚵仔煎): oysters, egg, and leafy greens in a chewy sweet-potato starch batter with sweet chili sauce — the starch makes it more calorie-dense than a plain omelette.
+        - Hand-shaken drinks (手搖飲) such as bubble tea (珍珠奶茶): a large cup is about 700 ml. Unless stated otherwise, assume full sugar (全糖, about 50–60 g sugar in a large cup); 半糖 is about half that, 微糖 about a third, 無糖 none. Less ice (少冰) means more drink volume, not less sugar. Tapioca pearls (珍珠) add roughly 200–250 kcal; cheese foam, pudding, or coconut jelly add more.
+        - Night-market snacks (夜市小吃) such as a fried chicken cutlet (雞排, about 250–300 g) or a grilled sausage wrapped in sticky rice (大腸包小腸) are single snack portions, not full restaurant mains.
+        """
     }
 
     /// Amino acid keys join the shared nutrient instruction only while the opt-in setting is on (#491),
