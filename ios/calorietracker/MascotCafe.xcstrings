@@ -110,6 +110,12 @@
             "state": "translated",
             "value": "认识语音吉祥物"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "認識語音吉祥物"
+          }
         }
       }
     },
@@ -221,6 +227,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "播放视频"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "播放影片"
           }
         }
       }

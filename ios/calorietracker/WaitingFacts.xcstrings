@@ -20,7 +20,8 @@
         "ru" : { "stringUnit" : { "state" : "translated", "value" : "Знаете ли вы?" } },
         "tr" : { "stringUnit" : { "state" : "translated", "value" : "Biliyor muydunuz?" } },
         "uk" : { "stringUnit" : { "state" : "translated", "value" : "Чи знали ви?" } },
-        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "你知道吗？" } }
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "你知道吗？" } },
+        "zh-Hant" : { "stringUnit" : { "state" : "translated", "value" : "你知道嗎？" } }
       }
     },
     "Vitamin C helps your body absorb iron from plant foods." : {
@@ -42,7 +43,8 @@
         "ru" : { "stringUnit" : { "state" : "translated", "value" : "Витамин C помогает организму усваивать железо из растительной пищи." } },
         "tr" : { "stringUnit" : { "state" : "translated", "value" : "C vitamini, vücudunuzun bitkisel besinlerdeki demiri emmesine yardımcı olur." } },
         "uk" : { "stringUnit" : { "state" : "translated", "value" : "Вітамін C допомагає організму засвоювати залізо з рослинної їжі." } },
-        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "维生素 C 能帮助身体吸收植物性食物中的铁。" } }
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "维生素 C 能帮助身体吸收植物性食物中的铁。" } },
+        "zh-Hant" : { "stringUnit" : { "state" : "translated", "value" : "維生素 C 能幫助身體吸收植物性食物中的鐵。" } }
       }
     },
     "Beans and lentils contain both protein and fiber." : {
@@ -64,7 +66,8 @@
         "ru" : { "stringUnit" : { "state" : "translated", "value" : "Фасоль и чечевица содержат и белок, и клетчатку." } },
         "tr" : { "stringUnit" : { "state" : "translated", "value" : "Fasulye ve mercimek hem protein hem de lif içerir." } },
         "uk" : { "stringUnit" : { "state" : "translated", "value" : "Квасоля й сочевиця містять і білок, і клітковину." } },
-        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "豆类和扁豆都含有蛋白质和膳食纤维。" } }
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "豆类和扁豆都含有蛋白质和膳食纤维。" } },
+        "zh-Hant" : { "stringUnit" : { "state" : "translated", "value" : "豆類和扁豆都含有蛋白質和膳食纖維。" } }
       }
     },
     "Oats contain beta-glucan, a type of soluble fiber." : {
@@ -86,7 +89,8 @@
         "ru" : { "stringUnit" : { "state" : "translated", "value" : "Овёс содержит бета-глюкан — разновидность растворимой клетчатки." } },
         "tr" : { "stringUnit" : { "state" : "translated", "value" : "Yulaf, çözünür bir lif türü olan beta glukan içerir." } },
         "uk" : { "stringUnit" : { "state" : "translated", "value" : "Овес містить бета-глюкан — різновид розчинної клітковини." } },
-        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "燕麦含有 β-葡聚糖，这是一种可溶性膳食纤维。" } }
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "燕麦含有 β-葡聚糖，这是一种可溶性膳食纤维。" } },
+        "zh-Hant" : { "stringUnit" : { "state" : "translated", "value" : "燕麥含有 β-葡聚糖，這是一種可溶性膳食纖維。" } }
       }
     },
     "Cucumbers and tomatoes are more than 90% water by weight." : {
@@ -108,7 +112,8 @@
         "ru" : { "stringUnit" : { "state" : "translated", "value" : "Вода составляет более 90% массы огурцов и помидоров." } },
         "tr" : { "stringUnit" : { "state" : "translated", "value" : "Salatalık ve domatesin ağırlığının %90’ından fazlası sudur." } },
         "uk" : { "stringUnit" : { "state" : "translated", "value" : "Вода становить понад 90% маси огірків і помідорів." } },
-        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "按重量计算，黄瓜和番茄的含水量都超过 90%。" } }
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "按重量计算，黄瓜和番茄的含水量都超过 90%。" } },
+        "zh-Hant" : { "stringUnit" : { "state" : "translated", "value" : "按重量計算，黃瓜和番茄的含水量都超過 90%。" } }
       }
     },
     "Strength training works against resistance. Your own body weight counts, too." : {
@@ -130,7 +135,8 @@
         "ru" : { "stringUnit" : { "state" : "translated", "value" : "Силовые тренировки предполагают работу с сопротивлением. Им может служить и вес собственного тела." } },
         "tr" : { "stringUnit" : { "state" : "translated", "value" : "Kuvvet antrenmanında bir dirence karşı çalışırsınız. Kendi vücut ağırlığınız da direnç oluşturabilir." } },
         "uk" : { "stringUnit" : { "state" : "translated", "value" : "Силові тренування передбачають роботу з опором. Для цього можна використовувати й вагу власного тіла." } },
-        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "力量训练需要克服阻力。你也可以利用自己的体重作为阻力。" } }
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "力量训练需要克服阻力。你也可以利用自己的体重作为阻力。" } },
+        "zh-Hant" : { "stringUnit" : { "state" : "translated", "value" : "力量訓練需要克服阻力。你也可以利用自己的體重作為阻力。" } }
       }
     }
   },

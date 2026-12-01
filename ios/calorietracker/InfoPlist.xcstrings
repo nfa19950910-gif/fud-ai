@@ -117,6 +117,12 @@
             "state": "translated",
             "value": "Fud AI, yiyecek ve barkodları taramak ve özel egzersizlerinizin fotoğrafını çekmek için kamerayı kullanır."
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fud AI 使用相機掃描食物和條形碼，併為你的自訂動作拍照。"
+          }
         }
       }
     },
@@ -236,6 +242,12 @@
             "state": "translated",
             "value": "Fud AI po klepnutí na Uložit uloží fotky jídel do tvé knihovny fotek."
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "當你點按“儲存”時，Fud AI 會將餐食照片儲存到照片相簿。"
+          }
         }
       }
     },
@@ -354,6 +366,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Fud AI 使用麦克风，以便你用语音记录食物并与语音助手对话。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fud AI 使用麥克風，以便你用語音記錄食物並與語音助手對話。"
           }
         }
       }

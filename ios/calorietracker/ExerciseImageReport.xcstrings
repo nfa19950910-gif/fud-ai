@@ -20,7 +20,8 @@
         "ru" : {"stringUnit": {"state": "translated", "value": "Сообщить о проблеме с изображением"}},
         "tr" : {"stringUnit": {"state": "translated", "value": "Görsel sorununu bildir"}},
         "uk" : {"stringUnit": {"state": "translated", "value": "Повідомити про проблему із зображенням"}},
-        "zh-Hans" : {"stringUnit": {"state": "translated", "value": "报告图片问题"}}
+        "zh-Hans" : {"stringUnit": {"state": "translated", "value": "报告图片问题"}},
+        "zh-Hant" : {"stringUnit": {"state": "translated", "value": "報告圖片問題"}}
       }
     },
     "What looks wrong in the image?" : {
@@ -42,7 +43,8 @@
         "ru" : {"stringUnit": {"state": "translated", "value": "Что не так с изображением?"}},
         "tr" : {"stringUnit": {"state": "translated", "value": "Görselde ne yanlış görünüyor?"}},
         "uk" : {"stringUnit": {"state": "translated", "value": "Що не так із зображенням?"}},
-        "zh-Hans" : {"stringUnit": {"state": "translated", "value": "图片哪里看起来不对？"}}
+        "zh-Hans" : {"stringUnit": {"state": "translated", "value": "图片哪里看起来不对？"}},
+        "zh-Hant" : {"stringUnit": {"state": "translated", "value": "圖片哪裡看起來不對？"}}
       }
     },
     "Reports become public. Don't include private information." : {
@@ -64,7 +66,8 @@
         "ru" : {"stringUnit": {"state": "translated", "value": "Сообщения становятся публичными. Не указывайте личные данные."}},
         "tr" : {"stringUnit": {"state": "translated", "value": "Bildirimler herkese açık olur. Özel bilgi eklemeyin."}},
         "uk" : {"stringUnit": {"state": "translated", "value": "Звіти стають публічними. Не додавайте приватну інформацію."}},
-        "zh-Hans" : {"stringUnit": {"state": "translated", "value": "报告会公开，请勿填写隐私信息。"}}
+        "zh-Hans" : {"stringUnit": {"state": "translated", "value": "报告会公开，请勿填写隐私信息。"}},
+        "zh-Hant" : {"stringUnit": {"state": "translated", "value": "報告會公開，請勿填寫隱私資訊。"}}
       }
     },
     "The app copies the report. In Fud AI’s Discord server, run /bug and paste it in the report field." : {
@@ -86,7 +89,8 @@
         "ru" : {"stringUnit": {"state": "translated", "value": "Сообщение копируется. На сервере Fud AI в Discord используйте /bug и вставьте его в поле report."}},
         "tr" : {"stringUnit": {"state": "translated", "value": "Bildirim kopyalanır. Fud AI Discord sunucusunda /bug komutunu kullanıp report alanına yapıştırın."}},
         "uk" : {"stringUnit": {"state": "translated", "value": "Звіт копіюється. На сервері Fud AI у Discord виконайте /bug і вставте його в поле report."}},
-        "zh-Hans" : {"stringUnit": {"state": "translated", "value": "报告会复制到剪贴板。在 Fud AI 的 Discord 服务器中运行 /bug，然后把报告粘贴到 report 字段。"}}
+        "zh-Hans" : {"stringUnit": {"state": "translated", "value": "报告会复制到剪贴板。在 Fud AI 的 Discord 服务器中运行 /bug，然后把报告粘贴到 report 字段。"}},
+        "zh-Hant" : {"stringUnit": {"state": "translated", "value": "報告會複製到剪貼簿。在 Fud AI 的 Discord 伺服器中執行 /bug，然後把報告貼上到 report 欄位。"}}
       }
     }
   },

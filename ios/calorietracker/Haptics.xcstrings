@@ -21,7 +21,8 @@
         "ru" : { "stringUnit" : { "state" : "translated", "value" : "Тактильный отклик" } },
         "tr" : { "stringUnit" : { "state" : "translated", "value" : "Dokunsal geri bildirim" } },
         "uk" : { "stringUnit" : { "state" : "translated", "value" : "Тактильний відгук" } },
-        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "触感反馈" } }
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "触感反馈" } },
+        "zh-Hant" : { "stringUnit" : { "state" : "translated", "value" : "觸感反饋" } }
       }
     }
   },

@@ -220,7 +220,17 @@ struct GeminiService {
     """
 
     private static var nutrientUnitsInstruction: String {
-        foodNutrientInstruction(includingAminoAcids: AminoAcidSettings.isEnabled)
+        foodNutrientInstruction(includingAminoAcids: AminoAcidSettings.isEnabled) + foodNameLanguageInstruction
+    }
+
+    /// When the app itself runs in Traditional Chinese (Taiwan), ask the model to name foods
+    /// and ingredients in Traditional Chinese with Taiwan usage, so diary entries match the UI
+    /// (for example 滷肉飯, 雞腿便當, 珍珠奶茶). Empty for every other language, so prompts
+    /// for all other users stay exactly as before.
+    private static var foodNameLanguageInstruction: String {
+        let preferred = Bundle.main.preferredLocalizations.first ?? Locale.current.identifier
+        guard preferred.hasPrefix("zh-Hant") else { return "" }
+        return "\nWrite the food \"name\" and ingredient names in Traditional Chinese as used in Taiwan (繁體中文，台灣用語). Keep the JSON keys and structure exactly as specified."
     }
 
     /// Amino acid keys join the shared nutrient instruction only while the opt-in setting is on (#491),

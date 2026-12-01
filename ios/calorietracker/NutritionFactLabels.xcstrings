@@ -116,6 +116,12 @@
             "state": "translated",
             "value": "%1$@：每 100 克含 %2$@"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@：每 100 克含 %2$@"
+          }
         }
       }
     },
@@ -230,6 +236,12 @@
           }
         },
         "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "生"
+          }
+        },
+        "zh-Hant": {
           "stringUnit": {
             "state": "translated",
             "value": "生"
@@ -352,6 +364,12 @@
             "state": "translated",
             "value": "生，带皮"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "生，帶皮"
+          }
         }
       }
     },
@@ -469,6 +487,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "干制"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "乾製"
           }
         }
       }
@@ -588,6 +612,12 @@
             "state": "translated",
             "value": "水煮，未加盐"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "水煮，未加鹽"
+          }
         }
       }
     },
@@ -706,6 +736,12 @@
             "state": "translated",
             "value": "熟制，未加盐"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "熟制，未加鹽"
+          }
         }
       }
     },
@@ -820,6 +856,12 @@
           }
         },
         "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "熟制"
+          }
+        },
+        "zh-Hant": {
           "stringUnit": {
             "state": "translated",
             "value": "熟制"
@@ -942,6 +984,12 @@
             "state": "translated",
             "value": "带皮烘烤，未加盐"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "帶皮烘烤，未加鹽"
+          }
         }
       }
     },
@@ -1059,6 +1107,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "烘烤后的果肉，未加盐"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "烘烤後的果肉，未加鹽"
           }
         }
       }
@@ -1178,6 +1232,12 @@
             "state": "translated",
             "value": "烘烤，未加盐"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "烘烤，未加鹽"
+          }
         }
       }
     },
@@ -1292,6 +1352,12 @@
           }
         },
         "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "全熟水煮"
+          }
+        },
+        "zh-Hant": {
           "stringUnit": {
             "state": "translated",
             "value": "全熟水煮"
@@ -1414,6 +1480,12 @@
             "state": "translated",
             "value": "原味，全脂牛奶制成"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "原味，全脂牛奶製成"
+          }
         }
       }
     },
@@ -1528,6 +1600,12 @@
           }
         },
         "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "烤制"
+          }
+        },
+        "zh-Hant": {
           "stringUnit": {
             "state": "translated",
             "value": "烤制"
@@ -1649,6 +1727,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "未加盐"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未加鹽"
           }
         }
       }

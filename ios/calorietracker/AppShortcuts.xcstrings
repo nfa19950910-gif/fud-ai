@@ -193,6 +193,16 @@
               "在${applicationName}中查看今天的营养"
             ]
           }
+        },
+        "zh-Hant" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "在${applicationName}中檢視今天的卡路里",
+              "在${applicationName}中檢視攝入了多少卡路里",
+              "在${applicationName}中檢視今天的營養"
+            ]
+          }
         }
       }
     },
@@ -388,6 +398,16 @@
               "在${applicationName}中追踪饮食"
             ]
           }
+        },
+        "zh-Hant" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "在${applicationName}中記錄食物",
+              "在${applicationName}中新增食物",
+              "在${applicationName}中追蹤飲食"
+            ]
+          }
         }
       }
     },
@@ -564,6 +584,15 @@
               "在${applicationName}中录入体重"
             ]
           }
+        },
+        "zh-Hant" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "在${applicationName}中記錄我的體重",
+              "在${applicationName}中錄入體重"
+            ]
+          }
         }
       }
     },
@@ -719,6 +748,14 @@
             "state" : "translated",
             "values" : [
               "在${applicationName}中执行快捷操作一"
+            ]
+          }
+        },
+        "zh-Hant" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "在${applicationName}中執行快捷操作一"
             ]
           }
         }
@@ -878,6 +915,14 @@
               "在${applicationName}中执行快捷操作三"
             ]
           }
+        },
+        "zh-Hant" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "在${applicationName}中執行快捷操作三"
+            ]
+          }
         }
       }
     },
@@ -1033,6 +1078,14 @@
             "state" : "translated",
             "values" : [
               "在${applicationName}中执行快捷操作二"
+            ]
+          }
+        },
+        "zh-Hant" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "在${applicationName}中執行快捷操作二"
             ]
           }
         }
@@ -1209,6 +1262,15 @@
             "values" : [
               "与${applicationName}对话",
               "在${applicationName}中开始语音聊天"
+            ]
+          }
+        },
+        "zh-Hant" : {
+          "stringSet" : {
+            "state" : "translated",
+            "values" : [
+              "與${applicationName}對話",
+              "在${applicationName}中開始語音聊天"
             ]
           }
         }
