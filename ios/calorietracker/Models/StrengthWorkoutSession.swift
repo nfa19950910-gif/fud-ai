@@ -759,6 +759,18 @@ struct StrengthExerciseLiftDay: Identifiable, Equatable, Hashable {
     let sets: [StrengthExerciseLiftSet]
 }
 
+/// One day of the per-exercise progress series: the heaviest performed set,
+/// the day's total volume, and the best estimated one-rep max. All values are
+/// kilograms, whatever unit each set was logged in.
+struct StrengthExerciseProgressDay: Identifiable, Equatable, Hashable {
+    var id: String { dateKey }
+    let dateKey: String
+    let date: Date
+    let maxWeightKg: Double
+    let totalVolumeKg: Double
+    let estimatedOneRepMaxKg: Double
+}
+
 enum StrengthExerciseLiftHistory {
     static func normalizedName(_ name: String) -> String {
         name
@@ -793,5 +805,46 @@ enum StrengthExerciseLiftHistory {
             return formatted.isEmpty ? nil : formatted
         }
         .joined(separator: ", ")
+    }
+
+    /// Kilograms for a performed set's logged load, whatever unit it was
+    /// entered in. Nil for bodyweight sets and unparseable text.
+    static func weightKilograms(for set: StrengthExerciseLiftSet) -> Double? {
+        guard let value = Double(set.weight.replacingOccurrences(of: ",", with: ".")),
+              value.isFinite, value > 0
+        else { return nil }
+        let unit = WeightUnit(rawValue: set.weightUnit) ?? .kg
+        return unit == .kg ? value : value / 2.204_622_621_8
+    }
+
+    /// Chronological progress series for the exercise history chart. Days
+    /// whose performed sets carry no load (bodyweight-only work) are skipped:
+    /// there is no weight or volume to plot for them. The estimated one-rep
+    /// max uses the Epley formula (weight × (1 + reps / 30)) per set and
+    /// keeps the day's best.
+    static func progressDays(from days: [StrengthExerciseLiftDay]) -> [StrengthExerciseProgressDay] {
+        days.compactMap { day in
+            var maxWeightKg: Double?
+            var bestOneRepMaxKg: Double?
+            var totalVolumeKg = 0.0
+            for set in day.sets {
+                guard let kilograms = weightKilograms(for: set) else { continue }
+                maxWeightKg = max(maxWeightKg ?? 0, kilograms)
+                guard let reps = Int(set.reps), reps > 0 else { continue }
+                totalVolumeKg += kilograms * Double(reps)
+                bestOneRepMaxKg = max(bestOneRepMaxKg ?? 0, kilograms * (1 + Double(reps) / 30))
+            }
+            guard let maxWeightKg,
+                  let date = StrengthWorkoutDate.date(for: day.dateKey)
+            else { return nil }
+            return StrengthExerciseProgressDay(
+                dateKey: day.dateKey,
+                date: date,
+                maxWeightKg: maxWeightKg,
+                totalVolumeKg: totalVolumeKg,
+                estimatedOneRepMaxKg: bestOneRepMaxKg ?? maxWeightKg
+            )
+        }
+        .sorted { $0.dateKey < $1.dateKey }
     }
 }
