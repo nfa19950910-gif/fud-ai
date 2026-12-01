@@ -20,7 +20,8 @@
         "ru" : {"stringUnit": {"state": "translated", "value": "Номер D-U-N-S"}},
         "tr" : {"stringUnit": {"state": "translated", "value": "D-U-N-S numarası"}},
         "uk" : {"stringUnit": {"state": "translated", "value": "Номер D-U-N-S"}},
-        "zh-Hans" : {"stringUnit": {"state": "translated", "value": "D-U-N-S 编号"}}
+        "zh-Hans" : {"stringUnit": {"state": "translated", "value": "D-U-N-S 编号"}},
+        "zh-Hant" : {"stringUnit": {"state": "translated", "value": "D-U-N-S 編號"}}
       }
     },
     "Issued %@" : {
@@ -42,7 +43,8 @@
         "ru" : {"stringUnit": {"state": "translated", "value": "Выдан %@"}},
         "tr" : {"stringUnit": {"state": "translated", "value": "Veriliş tarihi: %@"}},
         "uk" : {"stringUnit": {"state": "translated", "value": "Дата видачі: %@"}},
-        "zh-Hans" : {"stringUnit": {"state": "translated", "value": "签发日期：%@"}}
+        "zh-Hans" : {"stringUnit": {"state": "translated", "value": "签发日期：%@"}},
+        "zh-Hant" : {"stringUnit": {"state": "translated", "value": "簽發日期：%@"}}
       }
     },
     "Dun & Bradstreet" : { "shouldTranslate" : false }

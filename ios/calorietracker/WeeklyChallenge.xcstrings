@@ -116,6 +116,12 @@
             "state": "translated",
             "value": "#%1$@"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "第 %1$@ 名"
+          }
         }
       }
     },
@@ -230,6 +236,12 @@
           }
         },
         "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ / 300"
+          }
+        },
+        "zh-Hant": {
           "stringUnit": {
             "state": "translated",
             "value": "%1$@ / 300"
@@ -352,6 +364,12 @@
             "state": "translated",
             "value": "%1$@ / 28 b."
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@/28 分"
+          }
         }
       }
     },
@@ -469,6 +487,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "%1$@ / 7 dní"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@/7 天"
           }
         }
       }
@@ -588,6 +612,12 @@
             "state": "translated",
             "value": "%1$@ / 7 dní\n%2$@ kcal"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@/7 天\n%2$@ 千卡"
+          }
         }
       }
     },
@@ -702,6 +732,12 @@
           }
         },
         "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@/7 天\n%2$@ 千焦"
+          }
+        },
+        "zh-Hant": {
           "stringUnit": {
             "state": "translated",
             "value": "%1$@/7 天\n%2$@ 千焦"
@@ -824,6 +860,12 @@
             "state": "translated",
             "value": "%1$@ – %2$@"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@至%2$@"
+          }
         }
       }
     },
@@ -938,6 +980,12 @@
           }
         },
         "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "@%1$@ · %2$@"
+          }
+        },
+        "zh-Hant": {
           "stringUnit": {
             "state": "translated",
             "value": "@%1$@ · %2$@"
@@ -1060,6 +1108,12 @@
             "state": "translated",
             "value": "Akce pro"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "的更多操作"
+          }
         }
       }
     },
@@ -1177,6 +1231,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Aktivita"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "活動"
           }
         }
       }
@@ -1296,6 +1356,12 @@
             "state": "translated",
             "value": "Aktivita: den s kladným zapsaným výdejem při tréninku. Výživa: denní kalorie v rozmezí 85–115 % tvého cíle. Pravidelnost: v ten den zapsané jakékoli jídlo. Hydratace: splněný cíl vody, pokud je sledování zapnuté. Celkem: součet všech čtyř počtů dní, maximálně 28."
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "活動：記錄了正數鍛鍊消耗的日期。營養：每日卡路里在目標的 85–115% 以內。堅持：當天記錄了任何食物。飲水：啟用跟蹤時達到飲水目標。綜合：四項天數之和，最高 28 分。"
+          }
         }
       }
     },
@@ -1413,6 +1479,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Blokovat"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "遮蔽"
           }
         }
       }
@@ -1532,6 +1604,12 @@
             "state": "translated",
             "value": "Blokovaní účastníci"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已遮蔽的參與者"
+          }
         }
       }
     },
@@ -1649,6 +1727,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Počítá se lokálně. Nenahrávají se žádná nezpracovaná data o jídle, vodě a trénincích, data z Apple Health, tělesná váha ani údaje o hubnutí."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在本地計算。不會上傳任何關於飲食、飲水、訓練、健康、體重或減重的原始資料。"
           }
         }
       }
@@ -1768,6 +1852,12 @@
             "state": "translated",
             "value": "Zrušit"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "取消"
+          }
         }
       }
     },
@@ -1885,6 +1975,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Smazání výzvy čeká"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "連線後將刪除"
           }
         }
       }
@@ -2004,6 +2100,12 @@
             "state": "translated",
             "value": "Kategorie výzvy"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "挑戰類別"
+          }
         }
       }
     },
@@ -2121,6 +2223,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Smazání výzvy čeká a automaticky se zopakuje, až bude Fud AI online."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此裝置上已隱藏您的挑戰個人資料。聯網後，Fud AI 將再次嘗試刪除遠端個人資料和每週得分。"
           }
         }
       }
@@ -2240,6 +2348,12 @@
             "state": "translated",
             "value": "Zvol jiné zobrazované jméno, které odpovídá Pravidlům komunity."
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "請選擇一個符合社群規則的其他顯示名稱。"
+          }
         }
       }
     },
@@ -2357,6 +2471,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Pravidelnost"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "堅持"
           }
         }
       }
@@ -2476,6 +2596,12 @@
             "state": "translated",
             "value": "Zobrazované jméno"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "顯示名稱"
+          }
         }
       }
     },
@@ -2593,6 +2719,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Hotovo"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "完成"
           }
         }
       }
@@ -2712,6 +2844,12 @@
             "state": "translated",
             "value": "Upravit veřejný profil"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "編輯個人資料"
+          }
         }
       }
     },
@@ -2829,6 +2967,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Podmínky účasti a komunita"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "參與資格與社群"
           }
         }
       }
@@ -2948,6 +3092,12 @@
             "state": "translated",
             "value": "Zadej jen uživatelské jméno — bez @, mezer nebo URL profilu."
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "僅輸入使用者名稱，不要包含 @ 或連結。"
+          }
         }
       }
     },
@@ -3065,6 +3215,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Zadej uživatelské jméno, ne URL."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "僅輸入使用者名稱，不要包含 @ 或連結。"
           }
         }
       }
@@ -3184,6 +3340,12 @@
             "state": "translated",
             "value": "Zadej uživatelské jméno pro vybranou síť, nebo zvol Bez sociální sítě."
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "輸入所選社交平臺的使用者名稱，或選擇“不新增社交連結”。"
+          }
         }
       }
     },
@@ -3301,6 +3463,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Chyba"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "錯誤"
           }
         }
       }
@@ -3420,6 +3588,12 @@
             "state": "translated",
             "value": "Chyba: %1$@"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "錯誤： %1$@"
+          }
         }
       }
     },
@@ -3537,6 +3711,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Přesná týdenní souhrnná data"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "確切的每週彙總資料"
           }
         }
       }
@@ -3656,6 +3836,12 @@
             "state": "translated",
             "value": "Fud AI počítá tyto souhrny v tomto zařízení. Nikdy nenahrává názvy jídel, jídla, časové údaje, záznamy vody, podrobnosti tréninků, záznamy z Apple Health, tělesnou váhu ani hubnutí."
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fud AI 在此裝置上計算這些總數，絕不會上傳食物名稱、餐食、時間戳、飲水記錄、訓練詳情、健康記錄、體重或減重資料。"
+          }
         }
       }
     },
@@ -3773,6 +3959,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Fud AI se nepodařilo připojit k výzvě. Zkus to znovu."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fud AI 無法加入挑戰。請重試。"
           }
         }
       }
@@ -3892,6 +4084,12 @@
             "state": "translated",
             "value": "Fud AI pro toto potvrzení nečte ani nenahrává tvé datum narození."
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "進行此確認時，Fud AI 不會讀取或上傳你的出生日期。"
+          }
         }
       }
     },
@@ -4009,6 +4207,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Fud AI si uchovává jen zabezpečený údaj pro smazání a odstranění tvých vzdálených dat výzvy zkusí znovu, až budeš online."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此裝置上已隱藏您的挑戰個人資料。聯網後，Fud AI 將再次嘗試刪除遠端個人資料和每週得分。"
           }
         }
       }
@@ -4128,6 +4332,12 @@
             "state": "translated",
             "value": "Uživatelské jméno bez @"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "使用者名稱"
+          }
         }
       }
     },
@@ -4245,6 +4455,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Jak fungují body"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "積分計算方式"
           }
         }
       }
@@ -4364,6 +4580,12 @@
             "state": "translated",
             "value": "Hydratace"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "飲水"
+          }
         }
       }
     },
@@ -4481,6 +4703,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Souhlasím s Pravidly komunity"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "我接受社群規則，並會使用尊重他人且不冒充他人的個人資料。"
           }
         }
       }
@@ -4600,6 +4828,12 @@
             "state": "translated",
             "value": "Je mi 18 let nebo víc"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "我已年滿 18 歲"
+          }
         }
       }
     },
@@ -4717,6 +4951,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Vydávání se za jinou osobu"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "冒充他人"
           }
         }
       }
@@ -4836,6 +5076,12 @@
             "state": "translated",
             "value": "Nevhodné jméno"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "名稱不當"
+          }
         }
       }
     },
@@ -4953,6 +5199,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Připojit se"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "加入挑戰"
           }
         }
       }
@@ -5072,6 +5324,12 @@
             "state": "translated",
             "value": "Připojit se k týdenní výzvě"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "加入每週挑戰"
+          }
         }
       }
     },
@@ -5189,6 +5447,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Připoj se k dobrovolnému žebříčku, který chrání soukromí a hodnotí zdravé týdenní návyky — ne tělesnou váhu. Musí ti být alespoň 18 let."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "加入一個可選、注重隱私的排行榜，依據健康的每週習慣而非體重來排名。你必須年滿 18 歲。"
           }
         }
       }
@@ -5308,6 +5572,12 @@
             "state": "translated",
             "value": "Naposledy aktualizováno"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "上次更新："
+          }
         }
       }
     },
@@ -5425,6 +5695,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Naposledy aktualizováno %1$@"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "上次更新：%1$@"
           }
         }
       }
@@ -5544,6 +5820,12 @@
             "state": "translated",
             "value": "Výsledky žebříčku vidí jen ti, kdo se připojí. Kdykoli můžeš odejít a smazat svá vzdálená data výzvy."
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "排行榜結果僅對加入者可見。你可以隨時退出並刪除伺服器上的挑戰資料。"
+          }
         }
       }
     },
@@ -5661,6 +5943,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Odejít a smazat vzdálená data"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "退出並刪除"
           }
         }
       }
@@ -5780,6 +6068,12 @@
             "state": "translated",
             "value": "Opustit výzvu"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "退出"
+          }
         }
       }
     },
@@ -5897,6 +6191,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Opustit týdenní výzvu?"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "退出挑戰？"
           }
         }
       }
@@ -6016,6 +6316,12 @@
             "state": "translated",
             "value": "Načítám žebříček"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在載入排行榜"
+          }
         }
       }
     },
@@ -6133,6 +6439,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Spravovat blokované účastníky"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "管理已遮蔽使用者"
           }
         }
       }
@@ -6252,6 +6564,12 @@
             "state": "translated",
             "value": "Další akce pro %1$@"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ 的更多操作"
+          }
         }
       }
     },
@@ -6369,6 +6687,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Moje pozice"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "我的排名"
           }
         }
       }
@@ -6488,6 +6812,12 @@
             "state": "translated",
             "value": "Můj pokrok"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "我的進度"
+          }
         }
       }
     },
@@ -6605,6 +6935,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Sonraki"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "下一頁"
           }
         }
       }
@@ -6724,6 +7060,12 @@
             "state": "translated",
             "value": "Žádní blokovaní účastníci"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "您尚未遮蔽任何人。"
+          }
         }
       }
     },
@@ -6841,6 +7183,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Zatím nejsou k dispozici žádné výsledky žebříčku."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "目前還沒有其他上榜參與者。下拉即可重新整理。"
           }
         }
       }
@@ -6960,6 +7308,12 @@
             "state": "translated",
             "value": "Zatím nejsou zařazeni žádní další účastníci."
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "目前還沒有其他上榜參與者。下拉即可重新整理。"
+          }
         }
       }
     },
@@ -7077,6 +7431,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Bez sociální sítě"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無"
           }
         }
       }
@@ -7196,6 +7556,12 @@
             "state": "translated",
             "value": "Výživa"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "營養"
+          }
         }
       }
     },
@@ -7313,6 +7679,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "OK"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "好"
           }
         }
       }
@@ -7432,6 +7804,12 @@
             "state": "translated",
             "value": "Offline — zobrazují se uložené výsledky"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "離線 · 正在顯示上次儲存的排名"
+          }
         }
       }
     },
@@ -7549,6 +7927,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Offline — zobrazují se uložené výsledky · Naposledy aktualizováno %1$@"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "離線 · 正在顯示上次儲存的排名 · 上次更新：%1$@"
           }
         }
       }
@@ -7668,6 +8052,12 @@
             "state": "translated",
             "value": "Zařízení opouštějí jen týdenní souhrny"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "只有每週總數會離開你的裝置"
+          }
         }
       }
     },
@@ -7785,6 +8175,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Otevřít @%1$@ na %2$@"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在 %2$@ 上開啟 @%1$@"
           }
         }
       }
@@ -7904,6 +8300,12 @@
             "state": "translated",
             "value": "Otevře volitelný veřejný profil a formulář souhlasu."
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "開啟可選的公開資料和同意表單。"
+          }
         }
       }
     },
@@ -8021,6 +8423,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Volitelné podrobnosti"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "可選詳情"
           }
         }
       }
@@ -8140,6 +8548,12 @@
             "state": "translated",
             "value": "Volitelné podrobnosti nahlášení"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "可選詳情"
+          }
         }
       }
     },
@@ -8257,6 +8671,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Jiné"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "其他"
           }
         }
       }
@@ -8376,6 +8796,12 @@
             "state": "translated",
             "value": "Celkem"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "綜合"
+          }
         }
       }
     },
@@ -8493,6 +8919,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Účastník"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "參與者"
           }
         }
       }
@@ -8612,6 +9044,12 @@
             "state": "translated",
             "value": "Önceki"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "上一頁"
+          }
         }
       }
     },
@@ -8729,6 +9167,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Zobrazení pokroku"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "我的進度"
           }
         }
       }
@@ -8848,6 +9292,12 @@
             "state": "translated",
             "value": "Veřejný profil"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "公開資料"
+          }
         }
       }
     },
@@ -8965,6 +9415,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Sıralamalar"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "排名"
           }
         }
       }
@@ -9084,6 +9540,12 @@
             "state": "translated",
             "value": "Přečíst Pravidla komunity"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "閱讀社群規則"
+          }
         }
       }
     },
@@ -9201,6 +9663,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Důvod"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "原因"
           }
         }
       }
@@ -9320,6 +9788,12 @@
             "state": "translated",
             "value": "Vzdálená data výzvy nebyla smazána. Zkontroluj připojení a zkus to znovu."
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "伺服器上的挑戰資料未被刪除。請檢查網路連線後重試。"
+          }
         }
       }
     },
@@ -9437,6 +9911,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Nahlásit"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "舉報"
           }
         }
       }
@@ -9556,6 +10036,12 @@
             "state": "translated",
             "value": "Nahlásit účastníka"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "舉報參與者"
+          }
         }
       }
     },
@@ -9673,6 +10159,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Nahlášení odesláno"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "舉報已傳送"
           }
         }
       }
@@ -9792,6 +10284,12 @@
             "state": "translated",
             "value": "Důvod nahlášení"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "舉報原因"
+          }
         }
       }
     },
@@ -9909,6 +10407,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Nahlášení obsahuje jen ID účastníka, zvolený důvod a volitelné podrobnosti, které napíšeš. Žádná data o zdraví ani jídle nejsou zahrnuta."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "舉報僅包含參與者 ID、所選原因和可選詳情，絕不包含您的健康資料。"
           }
         }
       }
@@ -10028,6 +10532,12 @@
             "state": "translated",
             "value": "Zkusit smazání znovu"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重試刪除"
+          }
         }
       }
     },
@@ -10145,6 +10655,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Uložit"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "儲存"
           }
         }
       }
@@ -10264,6 +10780,12 @@
             "state": "translated",
             "value": "Ukládám veřejný profil"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在儲存公開資料"
+          }
         }
       }
     },
@@ -10381,6 +10903,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Odeslat nahlášení"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "傳送舉報"
           }
         }
       }
@@ -10500,6 +11028,12 @@
             "state": "translated",
             "value": "Sdílené týdenní souhrny"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "共享的每週總數"
+          }
         }
       }
     },
@@ -10617,6 +11151,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Odkaz na sociální síť"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "可選社交媒體使用者名稱（選擇一個）"
           }
         }
       }
@@ -10736,6 +11276,12 @@
             "state": "translated",
             "value": "Spam"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "垃圾資訊"
+          }
         }
       }
     },
@@ -10853,6 +11399,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Děkujeme. Nahlášení bylo odesláno ke kontrole."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "謝謝。舉報已提交稽核。"
           }
         }
       }
@@ -10972,6 +11524,12 @@
             "state": "translated",
             "value": "Önce görüntülediğiniz kategori dikkate alınır. Eşitlik olursa diğer gün sayıları belirler. Ardından antrenman kalorileri gelir; ancak Aktivite'de kaloriler diğer günlerden önce gelir. Hafta hâlâ aynıysa bu toplamlara önce ulaşan kişi önde kalır. Aynı toplamları yeniden kaydetmek bu zamanı değiştirmez."
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你正在檢視的類別優先。如果相同，其他天數決定名次，然後是鍛鍊卡路里。在活動中，卡路里排在其他天數之前。如果整週仍然相同，先達到這些總數的人排在前面。再次儲存相同的總數不會改變這個時間。"
+          }
         }
       }
     },
@@ -11089,6 +11647,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Žebříček se nepodařilo aktualizovat. Potáhni dolů a zkus to znovu."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法更新每週挑戰，請稍後重試。"
           }
         }
       }
@@ -11208,6 +11772,12 @@
             "state": "translated",
             "value": "Nahlášení se nepodařilo odeslat. Zkus to znovu."
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法傳送舉報。請重試。"
+          }
         }
       }
     },
@@ -11325,6 +11895,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Odblokovat"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "取消遮蔽"
           }
         }
       }
@@ -11444,6 +12020,12 @@
             "state": "translated",
             "value": "Neznámý účastník"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未知參與者"
+          }
         }
       }
     },
@@ -11561,6 +12143,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Nebezpečný obsah"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "危險內容"
           }
         }
       }
@@ -11680,6 +12268,12 @@
             "state": "translated",
             "value": "Aktualizuji žebříček"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在更新排行榜"
+          }
         }
       }
     },
@@ -11797,6 +12391,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Použij 2 až 40 písmen nebo číslic."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "2–40 個字元：字母、數字、空格、句點、下劃線、撇號或連字元"
           }
         }
       }
@@ -11916,6 +12516,12 @@
             "state": "translated",
             "value": "Použij 2–40 písmen nebo číslic. Povoleny jsou mezery, tečky, podtržítka, apostrofy a pomlčky."
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "2–40 個字元：字母、數字、空格、句點、下劃線、撇號或連字元"
+          }
         }
       }
     },
@@ -12033,6 +12639,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Čeká se na první aktualizaci"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "尚未更新"
           }
         }
       }
@@ -12152,6 +12764,12 @@
             "state": "translated",
             "value": "Týdenní výzva"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "每週挑戰"
+          }
         }
       }
     },
@@ -12269,6 +12887,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Siz"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你"
           }
         }
       }
@@ -12388,6 +13012,12 @@
             "state": "translated",
             "value": "Tvé zobrazované jméno a volitelně jedno uživatelské jméno ze sociální sítě vidí připojení účastníci."
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "參與者只能看到您的顯示名稱，以及可選的一個 X 或 Instagram 使用者名稱。體重和減重情況絕不會用於排名。"
+          }
         }
       }
     },
@@ -12505,6 +13135,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Tvé nejnovější týdenní souhrny jsou uložené v tomto zařízení a odeslání se automaticky zopakuje."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你最新的每週總數已儲存在此裝置上，並將自動重新傳送。"
           }
         }
       }
@@ -12624,6 +13260,12 @@
             "state": "translated",
             "value": "Tvůj veřejný profil výzvy se nepodařilo aktualizovat."
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法更新你的公開挑戰資料。"
+          }
         }
       }
     },
@@ -12741,6 +13383,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Tvůj veřejný profil, týdenní skóre a nahlášení výzvy budou z Fud AI smazány. Tvá soukromá historie jídla, vody a tréninků zůstane v tomto zařízení."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "這將刪除您的遠端挑戰個人資料和所有每週得分。您的私密食物、體重、鍛鍊和 Apple Health 資料仍保留在裝置上。"
           }
         }
       }
@@ -12860,6 +13508,12 @@
             "state": "translated",
             "value": "dní"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "天"
+          }
         }
       }
     },
@@ -12974,6 +13628,12 @@
           }
         },
         "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "kcal"
+          }
+        },
+        "zh-Hant": {
           "stringUnit": {
             "state": "translated",
             "value": "kcal"
@@ -13096,6 +13756,12 @@
             "state": "translated",
             "value": "bodů"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "分"
+          }
         }
       }
     },
@@ -13213,6 +13879,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "profil pro"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "的資料"
           }
         }
       }

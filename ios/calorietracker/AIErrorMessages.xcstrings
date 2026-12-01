@@ -4,25 +4,126 @@
     "ai.error.model_text_only": {
       "extractionState": "manual",
       "localizations": {
-        "ar": { "stringUnit": { "state": "translated", "value": "يقبل نموذج الذكاء الاصطناعي هذا النص فقط. صف الوجبة أو اختر نموذجًا يقبل الصور." } },
-        "az": { "stringUnit": { "state": "translated", "value": "Bu süni intellekt modeli yalnız mətn qəbul edir. Yeməyi təsvir edin və ya foto qəbul edən model seçin." } },
-        "cs": { "stringUnit": { "state": "translated", "value": "Tento model AI přijímá pouze text. Popište jídlo nebo vyberte model, který přijímá fotografie." } },
-        "de": { "stringUnit": { "state": "translated", "value": "Dieses KI-Modell akzeptiert nur Text. Beschreibe die Mahlzeit oder wähle ein Modell, das Fotos akzeptiert." } },
-        "en": { "stringUnit": { "state": "translated", "value": "This AI model only accepts text. Describe the meal or select a model that accepts photos." } },
-        "es": { "stringUnit": { "state": "translated", "value": "Este modelo de IA solo acepta texto. Describe la comida o elige un modelo que acepte fotos." } },
-        "fr": { "stringUnit": { "state": "translated", "value": "Ce modèle d’IA accepte uniquement du texte. Décrivez le repas ou choisissez un modèle qui accepte les photos." } },
-        "hi": { "stringUnit": { "state": "translated", "value": "यह AI मॉडल केवल टेक्स्ट स्वीकार करता है। भोजन का वर्णन करें या फ़ोटो स्वीकार करने वाला मॉडल चुनें।" } },
-        "it": { "stringUnit": { "state": "translated", "value": "Questo modello di IA accetta solo testo. Descrivi il pasto o scegli un modello che accetta foto." } },
-        "ja": { "stringUnit": { "state": "translated", "value": "このAIモデルはテキスト入力専用です。食事を文章で説明するか、写真に対応したモデルを選んでください。" } },
-        "ko": { "stringUnit": { "state": "translated", "value": "이 AI 모델은 텍스트만 입력할 수 있습니다. 식사를 설명하거나 사진을 지원하는 모델을 선택하세요." } },
-        "nl": { "stringUnit": { "state": "translated", "value": "Dit AI-model accepteert alleen tekst. Beschrijf de maaltijd of kies een model dat foto’s accepteert." } },
-        "pl": { "stringUnit": { "state": "translated", "value": "Ten model AI obsługuje tylko tekst. Opisz posiłek lub wybierz model obsługujący zdjęcia." } },
-        "pt-BR": { "stringUnit": { "state": "translated", "value": "Este modelo de IA aceita apenas texto. Descreva a refeição ou selecione um modelo que aceite fotos." } },
-        "ro": { "stringUnit": { "state": "translated", "value": "Acest model AI acceptă doar text. Descrie masa sau alege un model care acceptă fotografii." } },
-        "ru": { "stringUnit": { "state": "translated", "value": "Эта модель ИИ принимает только текст. Опишите блюдо или выберите модель, которая принимает фотографии." } },
-        "tr": { "stringUnit": { "state": "translated", "value": "Bu yapay zekâ modeli yalnızca metin kabul eder. Öğünü tarif edin veya fotoğraf kabul eden bir model seçin." } },
-        "uk": { "stringUnit": { "state": "translated", "value": "Ця модель ШІ приймає лише текст. Опишіть страву або виберіть модель, яка приймає фотографії." } },
-        "zh-Hans": { "stringUnit": { "state": "translated", "value": "此 AI 模型仅接受文本。请用文字描述餐食，或选择支持照片的模型。" } }
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يقبل نموذج الذكاء الاصطناعي هذا النص فقط. صف الوجبة أو اختر نموذجًا يقبل الصور."
+          }
+        },
+        "az": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bu süni intellekt modeli yalnız mətn qəbul edir. Yeməyi təsvir edin və ya foto qəbul edən model seçin."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tento model AI přijímá pouze text. Popište jídlo nebo vyberte model, který přijímá fotografie."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dieses KI-Modell akzeptiert nur Text. Beschreibe die Mahlzeit oder wähle ein Modell, das Fotos akzeptiert."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This AI model only accepts text. Describe the meal or select a model that accepts photos."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Este modelo de IA solo acepta texto. Describe la comida o elige un modelo que acepte fotos."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ce modèle d’IA accepte uniquement du texte. Décrivez le repas ou choisissez un modèle qui accepte les photos."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "यह AI मॉडल केवल टेक्स्ट स्वीकार करता है। भोजन का वर्णन करें या फ़ोटो स्वीकार करने वाला मॉडल चुनें।"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Questo modello di IA accetta solo testo. Descrivi il pasto o scegli un modello che accetta foto."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "このAIモデルはテキスト入力専用です。食事を文章で説明するか、写真に対応したモデルを選んでください。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이 AI 모델은 텍스트만 입력할 수 있습니다. 식사를 설명하거나 사진을 지원하는 모델을 선택하세요."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dit AI-model accepteert alleen tekst. Beschrijf de maaltijd of kies een model dat foto’s accepteert."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ten model AI obsługuje tylko tekst. Opisz posiłek lub wybierz model obsługujący zdjęcia."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Este modelo de IA aceita apenas texto. Descreva a refeição ou selecione um modelo que aceite fotos."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Acest model AI acceptă doar text. Descrie masa sau alege un model care acceptă fotografii."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Эта модель ИИ принимает только текст. Опишите блюдо или выберите модель, которая принимает фотографии."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bu yapay zekâ modeli yalnızca metin kabul eder. Öğünü tarif edin veya fotoğraf kabul eden bir model seçin."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ця модель ШІ приймає лише текст. Опишіть страву або виберіть модель, яка приймає фотографії."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此 AI 模型仅接受文本。请用文字描述餐食，或选择支持照片的模型。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此 AI 模型僅接受文字。請用文字描述餐食，或選擇支援照片的模型。"
+          }
+        }
       }
     },
     "ai.error.no_key": {
@@ -140,6 +241,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "尚未配置 API 密钥。请在“设置 → AI 提供商”中添加密钥。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "尚未配置 API 金鑰。請在“設定 → AI 提供商”中新增金鑰。"
           }
         }
       }
@@ -260,6 +367,12 @@
             "state": "translated",
             "value": "无法处理该图片。请换一张照片。"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法處理該圖片。請換一張照片。"
+          }
         }
       }
     },
@@ -378,6 +491,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "无法理解 AI 的回复。请重试。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法理解 AI 的回覆。請重試。"
           }
         }
       }
@@ -498,6 +617,12 @@
             "state": "translated",
             "value": "API URL 无效。请检查提供商设置。"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "API URL 無效。請檢查提供商設定。"
+          }
         }
       }
     },
@@ -616,6 +741,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "你似乎处于离线状态。请检查网络连接后重试。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你似乎處於離線狀態。請檢查網路連線後重試。"
           }
         }
       }
@@ -736,6 +867,12 @@
             "state": "translated",
             "value": "无法连接到 AI 提供商。请检查网络连接和提供商 URL，然后重试。"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法連線到 AI 提供商。請檢查網路連線和提供商 URL，然後重試。"
+          }
         }
       }
     },
@@ -854,6 +991,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "AI 响应时间过长。请重试，或在“设置 → AI 提供商”中延长请求超时时间。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AI 響應時間過長。請重試，或在“設定 → AI 提供商”中延長請求超時時間。"
           }
         }
       }
@@ -974,6 +1117,12 @@
             "state": "translated",
             "value": "你的 AI 账户点数已用完。请充值，或在“设置 → AI 提供商”中切换提供商。"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你的 AI 帳號點數已用完。請充值，或在“設定 → AI 提供商”中切換提供商。"
+          }
         }
       }
     },
@@ -1092,6 +1241,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "你的 AI 账户今日配额已用完。请明天再试，或在“设置 → AI 提供商”中切换提供商。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你的 AI 帳號今日配額已用完。請明天再試，或在“設定 → AI 提供商”中切換提供商。"
           }
         }
       }
@@ -1212,6 +1367,12 @@
             "state": "translated",
             "value": "你的 AI 账户已超出用量配额。请检查提供商的限制，或在“设置 → AI 提供商”中切换提供商。"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你的 AI 帳號已超出用量配額。請檢查提供商的限制，或在“設定 → AI 提供商”中切換提供商。"
+          }
         }
       }
     },
@@ -1330,6 +1491,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "所选模型或 API 端点不可用。请在“设置 → AI 提供商”中检查模型和 API URL。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "所選模型或 API 端點不可用。請在“設定 → AI 提供商”中檢查模型和 API URL。"
           }
         }
       }
@@ -1450,6 +1617,12 @@
             "state": "translated",
             "value": "你的 API 密钥已达到速率限制。请等待一分钟，或在“设置 → AI 提供商”中切换提供商。如果你使用的是免费套餐，请检查每日配额是否已用完。"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你的 API 金鑰已達到速率限制。請等待一分鐘，或在“設定 → AI 提供商”中切換提供商。如果你使用的是免費套餐，請檢查每日配額是否已用完。"
+          }
         }
       }
     },
@@ -1568,6 +1741,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "你的 API 密钥被拒绝。请打开“设置 → AI 提供商”，重新粘贴有效的密钥。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你的 API 金鑰被拒絕。請開啟“設定 → AI 提供商”，重新貼上有效的金鑰。"
           }
         }
       }
@@ -1688,6 +1867,12 @@
             "state": "translated",
             "value": "AI 提供商当前负载过高。我们已重试数次——请一分钟后再试，或在“设置 → AI 提供商”中切换提供商/模型。"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AI 提供商當前負載過高。我們已重試數次——請一分鐘後再試，或在“設定 → AI 提供商”中切換提供商/模型。"
+          }
         }
       }
     },
@@ -1806,6 +1991,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "AI 请求失败。请重试，或在“设置 → AI 提供商”中切换提供商。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AI 請求失敗。請重試，或在“設定 → AI 提供商”中切換提供商。"
           }
         }
       }
@@ -1926,6 +2117,12 @@
             "state": "translated",
             "value": "设备端 AI 运行环境不可用。请在“设置 → AI 提供商”中检查已下载的模型。"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "裝置端 AI 執行環境不可用。請在“設定 → AI 提供商”中檢查已下載的模型。"
+          }
         }
       }
     },
@@ -2044,6 +2241,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Apple 智能需要在受支持的 iPhone 上运行 iOS 26 或更高版本。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple 智慧需要在受支援的 iPhone 上執行 iOS 26 或更高版本。"
           }
         }
       }
@@ -2164,6 +2367,12 @@
             "state": "translated",
             "value": "AI 响应两次被截断。请尝试更短的输入或换一个模型。"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AI 響應兩次被截斷。請嘗試更短的輸入或換一個模型。"
+          }
         }
       }
     },
@@ -2283,6 +2492,12 @@
             "state": "translated",
             "value": "Apple 智能仅适用于纯文本请求。"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple 智慧僅適用於純文字請求。"
+          }
         }
       }
     },
@@ -2401,6 +2616,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "%1$@ 和备用 %2$@ 均失败。%3$@"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ 和備用 %2$@ 均失敗。%3$@"
           }
         }
       }

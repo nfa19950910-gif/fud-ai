@@ -20,7 +20,8 @@
         "ru": {"stringUnit": {"state": "translated", "value": "При участии в еженедельном испытании ваши баллы также публикуются в дневном и месячном рейтингах. Из каждого рейтинга можно выйти отдельно."}},
         "tr": {"stringUnit": {"state": "translated", "value": "Haftalık yarışmaya katıldığınızda puanlarınız günlük ve aylık sıralamalarda da paylaşılır. Her sıralamadan ayrı ayrı çıkabilirsiniz."}},
         "uk": {"stringUnit": {"state": "translated", "value": "Коли ви долучаєтеся до щотижневого змагання, ваші бали також з’являються в денному й місячному рейтингах. Кожен рейтинг можна залишити окремо."}},
-        "zh-Hans": {"stringUnit": {"state": "translated", "value": "加入每周挑战后，你的分数也会显示在每日和每月排行榜上。你可以单独退出任一排行榜。"}}
+        "zh-Hans": {"stringUnit": {"state": "translated", "value": "加入每周挑战后，你的分数也会显示在每日和每月排行榜上。你可以单独退出任一排行榜。"}},
+        "zh-Hant": {"stringUnit": {"state": "translated", "value": "加入每週挑戰後，你的分數也會顯示在每日和每月排行榜上。你可以單獨退出任一排行榜。"}}
       }
     },
     "Challenges" : {
@@ -42,7 +43,8 @@
         "ru" : {"stringUnit": {"state": "translated", "value": "Челленджи"}},
         "tr" : {"stringUnit": {"state": "translated", "value": "Meydan okumalar"}},
         "uk" : {"stringUnit": {"state": "translated", "value": "Виклики"}},
-        "zh-Hans" : {"stringUnit": {"state": "translated", "value": "挑战"}}
+        "zh-Hans" : {"stringUnit": {"state": "translated", "value": "挑战"}},
+        "zh-Hant" : {"stringUnit": {"state": "translated", "value": "挑戰"}}
       }
     },
     "Daily" : {
@@ -64,7 +66,8 @@
         "ru" : {"stringUnit": {"state": "translated", "value": "На день"}},
         "tr" : {"stringUnit": {"state": "translated", "value": "Günlük"}},
         "uk" : {"stringUnit": {"state": "translated", "value": "Щоденний"}},
-        "zh-Hans" : {"stringUnit": {"state": "translated", "value": "每日"}}
+        "zh-Hans" : {"stringUnit": {"state": "translated", "value": "每日"}},
+        "zh-Hant" : {"stringUnit": {"state": "translated", "value": "每日"}}
       }
     },
     "Weekly" : {
@@ -86,7 +89,8 @@
         "ru" : {"stringUnit": {"state": "translated", "value": "На неделю"}},
         "tr" : {"stringUnit": {"state": "translated", "value": "Haftalık"}},
         "uk" : {"stringUnit": {"state": "translated", "value": "Щотижневий"}},
-        "zh-Hans" : {"stringUnit": {"state": "translated", "value": "每周"}}
+        "zh-Hans" : {"stringUnit": {"state": "translated", "value": "每周"}},
+        "zh-Hant" : {"stringUnit": {"state": "translated", "value": "每週"}}
       }
     },
     "Monthly" : {
@@ -108,7 +112,8 @@
         "ru" : {"stringUnit": {"state": "translated", "value": "На месяц"}},
         "tr" : {"stringUnit": {"state": "translated", "value": "Aylık"}},
         "uk" : {"stringUnit": {"state": "translated", "value": "Щомісячний"}},
-        "zh-Hans" : {"stringUnit": {"state": "translated", "value": "每月"}}
+        "zh-Hans" : {"stringUnit": {"state": "translated", "value": "每月"}},
+        "zh-Hant" : {"stringUnit": {"state": "translated", "value": "每月"}}
       }
     },
     "Your points" : {
@@ -130,7 +135,8 @@
         "ru" : {"stringUnit": {"state": "translated", "value": "Ваши баллы"}},
         "tr" : {"stringUnit": {"state": "translated", "value": "Puanların"}},
         "uk" : {"stringUnit": {"state": "translated", "value": "Ваші бали"}},
-        "zh-Hans" : {"stringUnit": {"state": "translated", "value": "你的积分"}}
+        "zh-Hans" : {"stringUnit": {"state": "translated", "value": "你的积分"}},
+        "zh-Hant" : {"stringUnit": {"state": "translated", "value": "你的積分"}}
       }
     },
     "Points: %lld" : {
@@ -152,7 +158,8 @@
         "ru" : {"stringUnit": {"state": "translated", "value": "Баллы: %lld"}},
         "tr" : {"stringUnit": {"state": "translated", "value": "Puan: %lld"}},
         "uk" : {"stringUnit": {"state": "translated", "value": "Бали: %lld"}},
-        "zh-Hans" : {"stringUnit": {"state": "translated", "value": "积分：%lld"}}
+        "zh-Hans" : {"stringUnit": {"state": "translated", "value": "积分：%lld"}},
+        "zh-Hant" : {"stringUnit": {"state": "translated", "value": "積分：%lld"}}
       }
     },
     "Days: %lld" : {
@@ -174,7 +181,8 @@
         "ru" : {"stringUnit": {"state": "translated", "value": "Дни: %lld"}},
         "tr" : {"stringUnit": {"state": "translated", "value": "Gün: %lld"}},
         "uk" : {"stringUnit": {"state": "translated", "value": "Дні: %lld"}},
-        "zh-Hans" : {"stringUnit": {"state": "translated", "value": "天数：%lld"}}
+        "zh-Hans" : {"stringUnit": {"state": "translated", "value": "天数：%lld"}},
+        "zh-Hant" : {"stringUnit": {"state": "translated", "value": "天數：%lld"}}
       }
     },
     "Participants: %lld" : {
@@ -196,7 +204,8 @@
         "ru" : {"stringUnit": {"state": "translated", "value": "Участники: %lld"}},
         "tr" : {"stringUnit": {"state": "translated", "value": "Katılımcılar: %lld"}},
         "uk" : {"stringUnit": {"state": "translated", "value": "Учасники: %lld"}},
-        "zh-Hans" : {"stringUnit": {"state": "translated", "value": "参与者：%lld"}}
+        "zh-Hans" : {"stringUnit": {"state": "translated", "value": "参与者：%lld"}},
+        "zh-Hant" : {"stringUnit": {"state": "translated", "value": "參與者：%lld"}}
       }
     },
     "Join and share scores" : {
@@ -218,7 +227,8 @@
         "ru" : {"stringUnit": {"state": "translated", "value": "Участвовать и делиться результатами"}},
         "tr" : {"stringUnit": {"state": "translated", "value": "Katıl ve puanları paylaş"}},
         "uk" : {"stringUnit": {"state": "translated", "value": "Долучитися й ділитися результатами"}},
-        "zh-Hans" : {"stringUnit": {"state": "translated", "value": "加入并分享成绩"}}
+        "zh-Hans" : {"stringUnit": {"state": "translated", "value": "加入并分享成绩"}},
+        "zh-Hant" : {"stringUnit": {"state": "translated", "value": "加入並分享成績"}}
       }
     },
     "Leave and remove scores" : {
@@ -240,7 +250,8 @@
         "ru" : {"stringUnit": {"state": "translated", "value": "Выйти и удалить результаты"}},
         "tr" : {"stringUnit": {"state": "translated", "value": "Ayrıl ve puanları sil"}},
         "uk" : {"stringUnit": {"state": "translated", "value": "Вийти й видалити результати"}},
-        "zh-Hans" : {"stringUnit": {"state": "translated", "value": "退出并删除成绩"}}
+        "zh-Hans" : {"stringUnit": {"state": "translated", "value": "退出并删除成绩"}},
+        "zh-Hant" : {"stringUnit": {"state": "translated", "value": "退出並刪除成績"}}
       }
     },
     "Go to Weekly" : {
@@ -262,7 +273,8 @@
         "ru" : {"stringUnit": {"state": "translated", "value": "К недельному челленджу"}},
         "tr" : {"stringUnit": {"state": "translated", "value": "Haftalık mücadeleye git"}},
         "uk" : {"stringUnit": {"state": "translated", "value": "До щотижневого виклику"}},
-        "zh-Hans" : {"stringUnit": {"state": "translated", "value": "前往每周挑战"}}
+        "zh-Hans" : {"stringUnit": {"state": "translated", "value": "前往每周挑战"}},
+        "zh-Hant" : {"stringUnit": {"state": "translated", "value": "前往每週挑戰"}}
       }
     },
     "Build habits, not bigger numbers" : {
@@ -284,7 +296,8 @@
         "ru" : {"stringUnit": {"state": "translated", "value": "Формируйте привычки, а не гонитесь за цифрами"}},
         "tr" : {"stringUnit": {"state": "translated", "value": "Rakamları değil, alışkanlıkları geliştirin"}},
         "uk" : {"stringUnit": {"state": "translated", "value": "Розвивайте звички, а не ганяйтеся за цифрами"}},
-        "zh-Hans" : {"stringUnit": {"state": "translated", "value": "培养习惯，而不是追求更高数字"}}
+        "zh-Hans" : {"stringUnit": {"state": "translated", "value": "培养习惯，而不是追求更高数字"}},
+        "zh-Hant" : {"stringUnit": {"state": "translated", "value": "培養習慣，而不是追求更高數字"}}
       }
     },
     "Join Weekly to create your challenge profile first." : {
@@ -306,7 +319,8 @@
         "ru" : {"stringUnit": {"state": "translated", "value": "Сначала вступите в недельный челлендж, чтобы создать профиль."}},
         "tr" : {"stringUnit": {"state": "translated", "value": "Profil oluşturmak için önce haftalık mücadeleye katılın."}},
         "uk" : {"stringUnit": {"state": "translated", "value": "Спочатку долучіться до щотижневого виклику, щоб створити профіль."}},
-        "zh-Hans" : {"stringUnit": {"state": "translated", "value": "请先加入每周挑战以创建挑战资料。"}}
+        "zh-Hans" : {"stringUnit": {"state": "translated", "value": "请先加入每周挑战以创建挑战资料。"}},
+        "zh-Hant" : {"stringUnit": {"state": "translated", "value": "請先加入每週挑戰以建立挑戰資料。"}}
       }
     },
     "This board needs an updated challenge service." : {
@@ -328,7 +342,8 @@
         "ru" : {"stringUnit": {"state": "translated", "value": "Для этого рейтинга нужно обновление сервиса челленджей."}},
         "tr" : {"stringUnit": {"state": "translated", "value": "Bu sıralama için mücadele hizmetinin güncellenmesi gerekiyor."}},
         "uk" : {"stringUnit": {"state": "translated", "value": "Цей рейтинг потребує оновлення сервісу викликів."}},
-        "zh-Hans" : {"stringUnit": {"state": "translated", "value": "此排行榜需要更新挑战服务。"}}
+        "zh-Hans" : {"stringUnit": {"state": "translated", "value": "此排行榜需要更新挑战服务。"}},
+        "zh-Hant" : {"stringUnit": {"state": "translated", "value": "此排行榜需要更新挑戰服務。"}}
       }
     },
     "Joining shares your name and habit totals for this period with other participants. No diary entries, weight, or calorie amounts are shared." : {
@@ -350,7 +365,8 @@
         "ru" : {"stringUnit": {"state": "translated", "value": "Участники увидят ваше имя и суммарные результаты за период. Записи дневника, вес и количество калорий не передаются."}},
         "tr" : {"stringUnit": {"state": "translated", "value": "Katılınca adınız ve bu dönemin alışkanlık toplamları diğer katılımcılara görünür. Günlük kayıtları, kilo ve kalori miktarları paylaşılmaz."}},
         "uk" : {"stringUnit": {"state": "translated", "value": "Інші учасники побачать ваше ім’я та підсумки звичок за цей період. Записи щоденника, вага й кількість калорій не передаються."}},
-        "zh-Hans" : {"stringUnit": {"state": "translated", "value": "加入后，其他参与者将看到你的名称及本时段的习惯汇总。不会共享日记条目、体重或热量数值。"}}
+        "zh-Hans" : {"stringUnit": {"state": "translated", "value": "加入后，其他参与者将看到你的名称及本时段的习惯汇总。不会共享日记条目、体重或热量数值。"}},
+        "zh-Hant" : {"stringUnit": {"state": "translated", "value": "加入後，其他參與者將看到你的名稱及本時段的習慣彙總。不會共享日記條目、體重或熱量數值。"}}
       }
     },
     "Earn one point per habit each day: movement, food logging, nutrition goal, and water goal." : {
@@ -372,7 +388,8 @@
         "ru" : {"stringUnit": {"state": "translated", "value": "Каждый день получайте балл за каждую привычку: активность, запись еды и выполнение целей питания и воды."}},
         "tr" : {"stringUnit": {"state": "translated", "value": "Hareket, yemek kaydı, beslenme hedefi ve su hedefi için her gün birer puan kazanın."}},
         "uk" : {"stringUnit": {"state": "translated", "value": "Щодня отримуйте по балу за звичку: рух, запис їжі, досягнення цілі харчування й води."}},
-        "zh-Hans" : {"stringUnit": {"state": "translated", "value": "每天每项习惯获得一分：运动、记录饮食、达到营养目标和饮水目标。"}}
+        "zh-Hans" : {"stringUnit": {"state": "translated", "value": "每天每项习惯获得一分：运动、记录饮食、达到营养目标和饮水目标。"}},
+        "zh-Hant" : {"stringUnit": {"state": "translated", "value": "每天每項習慣獲得一分：運動、記錄飲食、達到營養目標和飲水目標。"}}
       }
     },
     "Earn a bonus point on days with three or more habits." : {
@@ -394,7 +411,8 @@
         "ru" : {"stringUnit": {"state": "translated", "value": "За день с тремя или более привычками начисляется бонусный балл."}},
         "tr" : {"stringUnit": {"state": "translated", "value": "Üç veya daha fazla alışkanlığı tamamladığınız günlerde bir bonus puan kazanın."}},
         "uk" : {"stringUnit": {"state": "translated", "value": "У дні з трьома або більше звичками нараховується бонусний бал."}},
-        "zh-Hans" : {"stringUnit": {"state": "translated", "value": "完成三项或以上习惯的当天可获得一分奖励。"}}
+        "zh-Hans" : {"stringUnit": {"state": "translated", "value": "完成三项或以上习惯的当天可获得一分奖励。"}},
+        "zh-Hant" : {"stringUnit": {"state": "translated", "value": "完成三項或以上習慣的當天可獲得一分獎勵。"}}
       }
     },
     "Your longest run of days with two or more habits earns one point for each day after the first." : {
@@ -416,7 +434,8 @@
         "ru" : {"stringUnit": {"state": "translated", "value": "В самой длинной серии дней с двумя или более привычками каждый день после первого приносит балл."}},
         "tr" : {"stringUnit": {"state": "translated", "value": "İki veya daha fazla alışkanlık içeren en uzun serinizde, ilk günden sonraki her gün bir puan getirir."}},
         "uk" : {"stringUnit": {"state": "translated", "value": "У найдовшій серії днів із двома або більше звичками кожен день після першого приносить бал."}},
-        "zh-Hans" : {"stringUnit": {"state": "translated", "value": "在每天至少完成两项习惯的最长连续记录中，从第二天开始每天得一分。"}}
+        "zh-Hans" : {"stringUnit": {"state": "translated", "value": "在每天至少完成两项习惯的最长连续记录中，从第二天开始每天得一分。"}},
+        "zh-Hant" : {"stringUnit": {"state": "translated", "value": "在每天至少完成兩項習慣的最長連續記錄中，從第二天開始每天得一分。"}}
       }
     },
     "Leave this challenge?" : {
@@ -438,7 +457,8 @@
         "ru" : {"stringUnit": {"state": "translated", "value": "Выйти из этого челленджа?"}},
         "tr" : {"stringUnit": {"state": "translated", "value": "Bu mücadeleden ayrılmak istiyor musunuz?"}},
         "uk" : {"stringUnit": {"state": "translated", "value": "Вийти з цього виклику?"}},
-        "zh-Hans" : {"stringUnit": {"state": "translated", "value": "退出此挑战？"}}
+        "zh-Hans" : {"stringUnit": {"state": "translated", "value": "退出此挑战？"}},
+        "zh-Hant" : {"stringUnit": {"state": "translated", "value": "退出此挑戰？"}}
       }
     },
     "This removes your scores for this time period only. Your other challenges and diary stay unchanged." : {
@@ -460,7 +480,8 @@
         "ru" : {"stringUnit": {"state": "translated", "value": "Удалятся только результаты за этот период. Другие челленджи и дневник не изменятся."}},
         "tr" : {"stringUnit": {"state": "translated", "value": "Yalnızca bu dönemin puanları kaldırılır. Diğer mücadeleler ve günlüğünüz değişmez."}},
         "uk" : {"stringUnit": {"state": "translated", "value": "Видаляються лише результати за цей період. Інші виклики та щоденник не змінюються."}},
-        "zh-Hans" : {"stringUnit": {"state": "translated", "value": "只会删除本时段的成绩。其他挑战和日记不受影响。"}}
+        "zh-Hans" : {"stringUnit": {"state": "translated", "value": "只会删除本时段的成绩。其他挑战和日记不受影响。"}},
+        "zh-Hant" : {"stringUnit": {"state": "translated", "value": "只會刪除本時段的成績。其他挑戰和日記不受影響。"}}
       }
     },
     "Leave all challenges?" : {
@@ -482,7 +503,8 @@
         "ru" : {"stringUnit": {"state": "translated", "value": "Выйти из всех челленджей?"}},
         "tr" : {"stringUnit": {"state": "translated", "value": "Tüm mücadelelerden ayrılmak istiyor musunuz?"}},
         "uk" : {"stringUnit": {"state": "translated", "value": "Вийти з усіх викликів?"}},
-        "zh-Hans" : {"stringUnit": {"state": "translated", "value": "退出所有挑战？"}}
+        "zh-Hans" : {"stringUnit": {"state": "translated", "value": "退出所有挑战？"}},
+        "zh-Hant" : {"stringUnit": {"state": "translated", "value": "退出所有挑戰？"}}
       }
     },
     "Your public profile, all scores, and challenge reports will be deleted. Your private diary stays on this device." : {
@@ -504,7 +526,8 @@
         "ru" : {"stringUnit": {"state": "translated", "value": "Публичный профиль, все результаты и жалобы будут удалены. Личный дневник останется на устройстве."}},
         "tr" : {"stringUnit": {"state": "translated", "value": "Herkese açık profiliniz, tüm puanlarınız ve şikayetleriniz silinir. Özel günlüğünüz cihazda kalır."}},
         "uk" : {"stringUnit": {"state": "translated", "value": "Публічний профіль, усі результати й скарги буде видалено. Приватний щоденник залишиться на пристрої."}},
-        "zh-Hans" : {"stringUnit": {"state": "translated", "value": "公开资料、所有成绩和挑战举报将被删除。私人日记仍保存在此设备上。"}}
+        "zh-Hans" : {"stringUnit": {"state": "translated", "value": "公开资料、所有成绩和挑战举报将被删除。私人日记仍保存在此设备上。"}},
+        "zh-Hant" : {"stringUnit": {"state": "translated", "value": "公開資料、所有成績和挑戰舉報將被刪除。私人日記仍儲存在此裝置上。"}}
       }
     },
     "Jump to my rank" : {
@@ -526,7 +549,8 @@
         "ru" : {"stringUnit": {"state": "translated", "value": "К моему месту"}},
         "tr" : {"stringUnit": {"state": "translated", "value": "Sıralamama git"}},
         "uk" : {"stringUnit": {"state": "translated", "value": "До мого місця"}},
-        "zh-Hans" : {"stringUnit": {"state": "translated", "value": "跳到我的排名"}}
+        "zh-Hans" : {"stringUnit": {"state": "translated", "value": "跳到我的排名"}},
+        "zh-Hant" : {"stringUnit": {"state": "translated", "value": "跳到我的排名"}}
       }
     },
     "The selected score comes first. Ties favor more different habits, steadier results across habits, and the other day counts. If those match, the person who reached them first ranks higher. Workout calories do not break ties." : {
@@ -548,7 +572,8 @@
         "ru" : {"stringUnit": {"state": "translated", "value": "Сначала учитывается выбранный результат. При равенстве важны разнообразие привычек, равномерность результатов и другие счётчики дней. Если и они равны, выше тот, кто достиг их раньше. Калории тренировки не влияют на ничью."}},
         "tr" : {"stringUnit": {"state": "translated", "value": "Önce seçili puan değerlendirilir. Eşitlikte daha çeşitli alışkanlıklar, daha dengeli sonuçlar ve diğer gün sayıları öne çıkar. Bunlar da eşitse önce ulaşan öndedir. Antrenman kalorileri eşitliği bozmaz."}},
         "uk" : {"stringUnit": {"state": "translated", "value": "Спочатку враховується вибраний результат. За рівності перевагу дають різноманітні звички, рівномірніші результати й решта лічильників днів. Якщо вони теж рівні, вище той, хто досяг результату раніше. Калорії тренувань не розв’язують нічию."}},
-        "zh-Hans" : {"stringUnit": {"state": "translated", "value": "优先比较所选积分。同分时，依次比较习惯的多样性、各项习惯的均衡程度及其他天数。如果仍相同，先达到这些成绩的人排名更高。运动消耗的热量不用于打破平局。"}}
+        "zh-Hans" : {"stringUnit": {"state": "translated", "value": "优先比较所选积分。同分时，依次比较习惯的多样性、各项习惯的均衡程度及其他天数。如果仍相同，先达到这些成绩的人排名更高。运动消耗的热量不用于打破平局。"}},
+        "zh-Hant" : {"stringUnit": {"state": "translated", "value": "優先比較所選積分。同分時，依次比較習慣的多樣性、各項習慣的均衡程度及其他天數。如果仍相同，先達到這些成績的人排名更高。運動消耗的熱量不用於打破平局。"}}
       }
     }
   },

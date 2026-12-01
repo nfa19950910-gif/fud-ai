@@ -547,6 +547,7 @@
 				tr,
 				uk,
 				"zh-Hans",
+				"zh-Hant",
 				Base,
 			);
 			mainGroup = BA8E0DEA2F33F197007DD537;

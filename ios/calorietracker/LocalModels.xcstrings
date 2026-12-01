@@ -116,6 +116,12 @@
             "state": "translated",
             "value": "Zrušit"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "取消"
+          }
         }
       }
     },
@@ -233,6 +239,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Smazat"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "刪除"
           }
         }
       }
@@ -352,6 +364,12 @@
             "state": "translated",
             "value": "Smazat model"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "刪除模型"
+          }
         }
       }
     },
@@ -469,6 +487,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Stáhnout"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "下載"
           }
         }
       }
@@ -588,6 +612,12 @@
             "state": "translated",
             "value": "Staženo"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已下載"
+          }
         }
       }
     },
@@ -705,6 +735,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Používá se"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "使用中"
           }
         }
       }
@@ -824,6 +860,12 @@
             "state": "translated",
             "value": "Vyžaduje pozornost"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "需要處理"
+          }
         }
       }
     },
@@ -941,6 +983,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Nestaženo"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未下載"
           }
         }
       }
@@ -1060,6 +1108,12 @@
             "state": "translated",
             "value": "Připravit"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "準備"
+          }
         }
       }
     },
@@ -1177,6 +1231,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Připravuji"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在準備"
           }
         }
       }
@@ -1296,6 +1356,12 @@
             "state": "translated",
             "value": "Připraveno"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "就緒"
+          }
         }
       }
     },
@@ -1414,6 +1480,12 @@
             "state": "translated",
             "value": "Ověřuji"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在驗證"
+          }
         }
       }
     },
@@ -1528,6 +1600,12 @@
           }
         },
         "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gemma 4 E2B"
+          }
+        },
+        "zh-Hant": {
           "stringUnit": {
             "state": "translated",
             "value": "Gemma 4 E2B"
@@ -1650,6 +1728,12 @@
             "state": "translated",
             "value": "Gemma 4 E2B (v zařízení)"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gemma 4 E2B（裝置端）"
+          }
         }
       }
     },
@@ -1767,6 +1851,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Průběh stahování Gemma 4"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gemma 4 下載進度"
           }
         }
       }
@@ -1886,6 +1976,12 @@
             "state": "translated",
             "value": "Ověřování staženého modelu Gemma 4"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在驗證 Gemma 4 下載內容"
+          }
         }
       }
     },
@@ -2003,6 +2099,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Zdroj modelu"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "模型來源"
           }
         }
       }
@@ -2122,6 +2224,12 @@
             "state": "translated",
             "value": "Smazat Gemma 4?"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "刪除 Gemma 4？"
+          }
         }
       }
     },
@@ -2239,6 +2347,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Stažený model a jeho zkompilovaná mezipaměť budou z tohoto iPhonu odstraněny. Později ho můžeš stáhnout znovu."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "下載的模型及其編譯快取將從此 iPhone 中移除。您稍後可以重新下載。"
           }
         }
       }
@@ -2358,6 +2472,12 @@
             "state": "translated",
             "value": "Vyžaduje zařízení s 8 GB RAM"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "需要 8 GB 記憶體"
+          }
         }
       }
     },
@@ -2475,6 +2595,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Tento obrazový a textový model v zařízení je dostupný na iPhonech s alespoň 8 GB fyzické paměti."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此裝置端影象和文字模型可用於實體記憶體至少為 8 GB 的 iPhone。"
           }
         }
       }
@@ -2594,6 +2720,12 @@
             "state": "translated",
             "value": "Ke stažení je 2,59 GB. Fud AI navíc kontroluje 1 GB volného místa jako rezervu pro instalaci."
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "下載大小為 2.59 GB。Fud AI 會檢查是否另有 1 GB 可用安裝空間。"
+          }
         }
       }
     },
@@ -2711,6 +2843,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ověřeno a uloženo lokálně (%@). Klepni na Připravit teď, jinak se načte při prvním použití."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已驗證並儲存在本地（%@）。現在輕點“準備”，否則將在首次使用時載入。"
           }
         }
       }
@@ -2830,6 +2968,12 @@
             "state": "translated",
             "value": "Ověřeno a uloženo lokálně. Klepni na Připravit teď, jinak se načte při prvním použití."
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已驗證並儲存在本地。現在輕點“準備”，否則將在首次使用時載入。"
+          }
         }
       }
     },
@@ -2947,6 +3091,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Stahuji určený model Gemma 4… Nech aplikaci Fud AI otevřenou, dokud stahování neskončí."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在下載固定版本的 Gemma 4 模型… 完成前請保持 Fud AI 開啟。"
           }
         }
       }
@@ -3066,6 +3216,12 @@
             "state": "translated",
             "value": "Před instalací kontroluji přesnou velikost souboru a SHA-256…"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "安裝前正在檢查確切的檔案大小和 SHA-256…"
+          }
         }
       }
     },
@@ -3183,6 +3339,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Kompiluji a načítám běhové prostředí LiteRT-LM Metal…"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在編譯並載入 LiteRT-LM Metal 執行時…"
           }
         }
       }
@@ -3302,6 +3464,12 @@
             "state": "translated",
             "value": "Připraveno pro soukromé offline zpracování fotek jídla a textu."
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已可私密、離線處理食物影象和文字。"
+          }
         }
       }
     },
@@ -3419,6 +3587,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Generuji lokálně na tomto iPhonu…"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在此 iPhone 上本地生成…"
           }
         }
       }
@@ -3538,6 +3712,12 @@
             "state": "translated",
             "value": "Gemma 4 vyžaduje iPhone s alespoň 8 GB paměti."
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gemma 4 需要記憶體至少為 8 GB 的 iPhone。"
+          }
         }
       }
     },
@@ -3655,6 +3835,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Gemma 4 není stažená. Stáhni ji v Nastavení → Poskytovatelé AI."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gemma 4 尚未下載。請前往“設定”→“AI 提供商”下載。"
           }
         }
       }
@@ -3774,6 +3960,12 @@
             "state": "translated",
             "value": "Gemma 4 je právě zaneprázdněná. Počkej prosím, až skončí aktuální operace."
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gemma 4 正忙。請等待當前操作完成。"
+          }
         }
       }
     },
@@ -3891,6 +4083,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Gemma 4 potřebuje %@ volného místa včetně rezervy pro instalaci. Tento iPhone má momentálně k dispozici %@."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gemma 4 需要 %@ 可用空間（包括安裝餘量）。此 iPhone 當前有 %@ 可用。"
           }
         }
       }
@@ -4010,6 +4208,12 @@
             "state": "translated",
             "value": "Dostupné úložiště se nepodařilo zkontrolovat, proto se stahování velkého modelu nespustilo."
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法檢查可用儲存空間，因此未開始下載大型模型。"
+          }
         }
       }
     },
@@ -4127,6 +4331,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Stažený model Gemma 4 se nepodařilo ověřit (%@). Zkus to prosím znovu."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法驗證 Gemma 4 下載內容（%@）。請重試。"
           }
         }
       }
@@ -4246,6 +4456,12 @@
             "state": "translated",
             "value": "Gemma 4 vrátila prázdnou odpověď. Zkus to prosím znovu."
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gemma 4 返回了空響應。請重試。"
+          }
         }
       }
     },
@@ -4363,6 +4579,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "očekáváno %@ bajtů, přijato %@"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "預期 %@ 位元組，收到 %@"
           }
         }
       }
@@ -4482,6 +4704,12 @@
             "state": "translated",
             "value": "Neshoda SHA-256"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SHA-256 不匹配"
+          }
         }
       }
     },
@@ -4599,6 +4827,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Server modelu vrátil neplatnou odpověď."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "模型伺服器返回了無效響應。"
           }
         }
       }
@@ -4718,6 +4952,12 @@
             "state": "translated",
             "value": "Server modelu vrátil HTTP %@."
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "模型伺服器返回了 HTTP %@。"
+          }
         }
       }
     },
@@ -4836,6 +5076,12 @@
             "state": "translated",
             "value": "Stahování modelu skončilo bez souboru."
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "模型下載已完成，但沒有檔案。"
+          }
         }
       }
     },
@@ -4950,6 +5196,12 @@
           }
         },
         "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Whisper Base"
+          }
+        },
+        "zh-Hant": {
           "stringUnit": {
             "state": "translated",
             "value": "Whisper Base"
@@ -5072,6 +5324,12 @@
             "state": "translated",
             "value": "Whisper Base (v zařízení)"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Whisper Base（裝置端）"
+          }
         }
       }
     },
@@ -5189,6 +5447,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Vícejazyčný Whisper Base běžící celý na tomto iPhonu. Stáhni ho jednou pro soukromý offline přepis."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "多語言 Whisper Base 完全在此 iPhone 上執行。下載一次即可進行私密的離線轉寫。"
           }
         }
       }
@@ -5308,6 +5572,12 @@
             "state": "translated",
             "value": "Průběh stahování Whisper Base"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Whisper Base 下載進度"
+          }
         }
       }
     },
@@ -5425,6 +5695,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Smazat Whisper Base?"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "刪除 Whisper Base？"
           }
         }
       }
@@ -5544,6 +5820,12 @@
             "state": "translated",
             "value": "Stažený model bude z tohoto iPhonu odstraněn. Později ho můžeš stáhnout znovu."
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "下載的模型將從此 iPhone 中移除。您稍後可以重新下載。"
+          }
         }
       }
     },
@@ -5661,6 +5943,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Asi 147 MB. Po stažení běží zcela v zařízení."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "約 147 MB。下載後完全在裝置端執行。"
           }
         }
       }
@@ -5780,6 +6068,12 @@
             "state": "translated",
             "value": "Uloženo lokálně (%@). Žádný zvuk neopustí tento iPhone."
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已儲存在本地（%@）。任何音訊都不會離開此 iPhone。"
+          }
         }
       }
     },
@@ -5897,6 +6191,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Uloženo lokálně. Žádný zvuk neopustí tento iPhone."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已儲存在本地。任何音訊都不會離開此 iPhone。"
           }
         }
       }
@@ -6016,6 +6316,12 @@
             "state": "translated",
             "value": "Stahuji vícejazyčný model Core ML…"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在下載多語言 Core ML 模型…"
+          }
         }
       }
     },
@@ -6133,6 +6439,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Optimalizuji model pro tento iPhone…"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在為此 iPhone 最佳化模型…"
           }
         }
       }
@@ -6252,6 +6564,12 @@
             "state": "translated",
             "value": "Přepisuji lokálně…"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在本地轉寫…"
+          }
         }
       }
     },
@@ -6369,6 +6687,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Whisper Base není stažený. Stáhni ho v Nastavení → Převod řeči na text."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Whisper Base 尚未下載。請前往“設定”→“語音轉文字”下載。"
           }
         }
       }
@@ -6488,6 +6812,12 @@
             "state": "translated",
             "value": "Whisper Base je zaneprázdněný. Počkej, než se dokončí aktuální operace."
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Whisper Base 正忙。請等待當前操作完成。"
+          }
         }
       }
     },
@@ -6605,6 +6935,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Whisper Base v této nahrávce nerozpoznal žádnou řeč."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Whisper Base 未在此錄音中檢測到任何語音。"
           }
         }
       }
@@ -6724,6 +7060,12 @@
             "state": "translated",
             "value": "Načítám upozornění…"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在載入宣告…"
+          }
         }
       }
     },
@@ -6841,6 +7183,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Upozornění třetích stran pro LiteRT-LM"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LiteRT-LM 第三方宣告"
           }
         }
       }
@@ -6960,6 +7308,12 @@
             "state": "translated",
             "value": "Upozornění nejsou k dispozici"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "宣告不可用"
+          }
         }
       }
     },
@@ -7077,6 +7431,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Upozornění LiteRT-LM"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LiteRT-LM 宣告"
           }
         }
       }
@@ -7196,6 +7556,12 @@
             "state": "translated",
             "value": "Přiložený soubor s upozorněními nebyl nalezen."
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "找不到內建的宣告檔案。"
+          }
         }
       }
     },
@@ -7313,6 +7679,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Přiložený soubor s upozorněními nelze otevřít."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法開啟內建的宣告檔案。"
           }
         }
       }
@@ -7432,6 +7804,12 @@
             "state": "translated",
             "value": "Upozornění třetích stran pro LiteRT-LM"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LiteRT-LM 第三方宣告"
+          }
         }
       }
     },
@@ -7549,6 +7927,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Model v zařízení"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "裝置端模型"
           }
         }
       }

@@ -20,7 +20,8 @@
         "ru" : { "stringUnit" : { "state" : "translated", "value" : "Прерывать ответ, когда я говорю" } },
         "tr" : { "stringUnit" : { "state" : "translated", "value" : "Konuştuğumda yanıtı kes" } },
         "uk" : { "stringUnit" : { "state" : "translated", "value" : "Переривати відповідь, коли я говорю" } },
-        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "我说话时打断回复" } }
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "我说话时打断回复" } },
+        "zh-Hant" : { "stringUnit" : { "state" : "translated", "value" : "我說話時打斷回覆" } }
       }
     },
     "Turn this off if background noise cuts off replies. Wait for the reply to finish before speaking." : {
@@ -42,7 +43,8 @@
         "ru" : { "stringUnit" : { "state" : "translated", "value" : "Отключите эту настройку, если фоновый шум прерывает ответы. Дождитесь конца ответа, прежде чем говорить." } },
         "tr" : { "stringUnit" : { "state" : "translated", "value" : "Arka plan gürültüsü yanıtları kesiyorsa bu seçeneği kapatın. Konuşmadan önce yanıtın bitmesini bekleyin." } },
         "uk" : { "stringUnit" : { "state" : "translated", "value" : "Вимкніть цю опцію, якщо фоновий шум перериває відповіді. Дочекайтеся завершення відповіді, перш ніж говорити." } },
-        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "如果背景噪音会打断回复，请关闭此选项。等回复结束后再开口。" } }
+        "zh-Hans" : { "stringUnit" : { "state" : "translated", "value" : "如果背景噪音会打断回复，请关闭此选项。等回复结束后再开口。" } },
+        "zh-Hant" : { "stringUnit" : { "state" : "translated", "value" : "如果背景噪音會打斷回覆，請關閉此選項。等回覆結束後再開口。" } }
       }
     }
   },

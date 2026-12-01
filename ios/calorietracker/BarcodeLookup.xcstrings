@@ -117,6 +117,12 @@
             "state": "translated",
             "value": "你似乎处于离线状态。请检查网络连接后重新扫描。"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你似乎處於離線狀態。請檢查網路連線後重新掃描。"
+          }
         }
       }
     },
@@ -235,6 +241,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Open Food Facts 响应时间过长。请重新扫描。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Food Facts 響應時間過長。請重新掃描。"
           }
         }
       }
@@ -356,6 +368,12 @@
             "state": "translated",
             "value": "Čárový kód se nepodařilo přečíst. Zkus ho naskenovat znovu."
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法讀取此條形碼。請重新掃描。"
+          }
         }
       }
     },
@@ -475,6 +493,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Open Food Facts vrátil neočekávanou odpověď."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Food Facts 返回了意外響應。"
           }
         }
       }
@@ -596,6 +620,12 @@
             "state": "translated",
             "value": "Čárový kód byl nalezen, ale nutriční údaje jsou neúplné. Naskenuj raději nutriční etiketu."
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已找到此條形碼，但營養資料不完整。請改為掃描營養成分表。"
+          }
         }
       }
     },
@@ -715,6 +745,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Vyhledání čárového kódu selhalo. Zkontroluj připojení a zkus to znovu."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "條形碼查詢失敗。請檢查網路連線後重試。"
           }
         }
       }
@@ -836,6 +872,12 @@
             "state": "translated",
             "value": "Produkt nebyl v Open Food Facts nalezen. Naskenuj raději nutriční etiketu."
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Food Facts 中未找到該產品。請改為掃描營養成分表。"
+          }
         }
       }
     },
@@ -955,6 +997,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Příliš mnoho vyhledávání čárových kódů. Chvíli počkej a zkus to znovu."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "條形碼查詢次數過多。請稍候再試。"
           }
         }
       }
@@ -1076,6 +1124,12 @@
             "state": "translated",
             "value": "Open Food Facts je dočasně nedostupný. Zkus to později."
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Food Facts 暫時不可用。請稍後再試。"
+          }
         }
       }
     },
@@ -1196,6 +1250,12 @@
             "state": "translated",
             "value": "Čárový kód %@"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "條形碼 %@"
+          }
         }
       }
     },
@@ -1315,6 +1375,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "USDA FoodData Central 拒绝了你的 API 密钥。请在“设置 > 产品信息”中检查，或改为扫描营养成分标签。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "USDA FoodData Central 拒絕了你的 API 金鑰。請在“設定 > 產品資訊”中檢查，或改為掃描營養成分標籤。"
           }
         }
       }
