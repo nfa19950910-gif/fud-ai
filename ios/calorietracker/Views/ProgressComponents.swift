@@ -2080,3 +2080,720 @@ struct AllBodyMeasurementsHistoryView: View {
         return sites.joined(separator: " · ")
     }
 }
+
+// MARK: - Muscle Mass Chart Section
+
+/// Visual twin of BodyFatChartSection for muscle-mass readings (in kg, shown
+/// in the user's weight unit). No goal line and no HealthKit anywhere: muscle
+/// mass is a local-only trend from BodyCompositionStore.
+struct MuscleMassChartSection: View {
+    let entries: [BodyCompositionEntry]
+    let currentMuscleMassKg: Double?
+    let onLogMuscleMass: () -> Void
+    @AppStorage("weightUnit") private var weightUnitRaw = "lbs"
+    @State private var inspectedPoint: TrendPoint?
+
+    private var useMetric: Bool { weightUnitRaw == "kg" }
+
+    private func displayMass(_ kg: Double) -> Double {
+        useMetric ? kg : kg * 2.20462
+    }
+
+    private var unit: String { useMetric ? "kg" : "lbs" }
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 12) {
+            HStack {
+                Text("Muscle Mass")
+                    .font(.system(.headline, design: .rounded, weight: .semibold))
+                Spacer()
+                Button(action: onLogMuscleMass) {
+                    Label("Log Muscle Mass", systemImage: "plus.circle.fill")
+                        .font(.system(.subheadline, design: .rounded, weight: .medium))
+                        .foregroundStyle(AppColors.calorie)
+                }
+            }
+
+            if entries.isEmpty {
+                emptyState(String(localized: "Log your first muscle mass reading to see trends"))
+            } else {
+                HStack(spacing: 8) {
+                    if let current = currentMuscleMassKg {
+                        StatBadge(label: "Current", value: String(format: "%.1f %@", displayMass(current), unit))
+                    }
+                    StatBadge(label: "Net Change", value: formattedMuscleMassChange)
+                    StatBadge(label: "Average", value: formattedAverageMuscleMass)
+                }
+
+                Chart {
+                    ForEach(plottedPoints) { point in
+                        AreaMark(
+                            x: .value("Date", point.date, unit: .day),
+                            yStart: .value("Visible range minimum", muscleMassYDomain.lowerBound),
+                            yEnd: .value("Muscle Mass", point.value)
+                        )
+                        .foregroundStyle(
+                            LinearGradient(
+                                colors: [AppColors.calorie.opacity(0.12), AppColors.calorie.opacity(0.01)],
+                                startPoint: .top,
+                                endPoint: .bottom
+                            )
+                        )
+                        .interpolationMethod(.catmullRom)
+
+                        LineMark(
+                            x: .value("Date", point.date, unit: .day),
+                            y: .value("Muscle Mass", point.value)
+                        )
+                        .foregroundStyle(AppColors.calorie)
+                        .interpolationMethod(.catmullRom)
+                        .lineStyle(StrokeStyle(lineWidth: 2.5, lineCap: .round, lineJoin: .round))
+
+                        if showsPointMarks {
+                            PointMark(
+                                x: .value("Date", point.date, unit: .day),
+                                y: .value("Muscle Mass", point.value)
+                            )
+                            .foregroundStyle(AppColors.calorie)
+                            .symbolSize(38)
+                        }
+                    }
+
+                    if let inspectedPoint {
+                        RuleMark(x: .value("Selected date", inspectedPoint.date))
+                            .foregroundStyle(AppColors.calorie.opacity(0.6))
+                            .lineStyle(StrokeStyle(lineWidth: 1.25, dash: [3, 3]))
+
+                        PointMark(
+                            x: .value("Selected date", inspectedPoint.date, unit: .day),
+                            y: .value("Selected muscle mass", inspectedPoint.value)
+                        )
+                        .foregroundStyle(.primary)
+                        .symbolSize(115)
+
+                        PointMark(
+                            x: .value("Selected date", inspectedPoint.date, unit: .day),
+                            y: .value("Selected muscle mass", inspectedPoint.value)
+                        )
+                        .foregroundStyle(AppColors.calorie)
+                        .symbolSize(52)
+                    }
+                }
+                .chartYScale(domain: muscleMassYDomain)
+                .chartXAxis {
+                    AxisMarks(values: .stride(by: .day, count: xAxis.strideDays)) { _ in
+                        AxisGridLine(stroke: StrokeStyle(lineWidth: 0.6, dash: [3, 4]))
+                            .foregroundStyle(Color.primary.opacity(0.11))
+                        AxisValueLabel(format: xAxis.labelFormat)
+                            .foregroundStyle(Color.secondary)
+                    }
+                }
+                .chartYAxis {
+                    AxisMarks(position: .trailing, values: .automatic(desiredCount: 5)) {
+                        AxisGridLine(stroke: StrokeStyle(lineWidth: 0.6))
+                            .foregroundStyle(Color.primary.opacity(0.10))
+                        AxisValueLabel()
+                            .foregroundStyle(Color.secondary)
+                    }
+                }
+                .chartPlotStyle { plotArea in
+                    plotArea.background(
+                        AppColors.calorie.opacity(0.025),
+                        in: RoundedRectangle(cornerRadius: 10, style: .continuous)
+                    )
+                }
+                .frame(height: 190)
+                .clipped()
+                .chartOverlay { proxy in
+                    GeometryReader { geometry in
+                        let plotFrame = proxy.plotFrame.map { geometry[$0] }
+
+                        ZStack(alignment: .topLeading) {
+                            Color.clear
+                                .contentShape(Rectangle())
+                                .simultaneousGesture(
+                                    DragGesture(minimumDistance: 6)
+                                        .onChanged { value in
+                                            guard abs(value.translation.width) > abs(value.translation.height),
+                                                  let plotFrame else { return }
+                                            inspectMuscleMass(
+                                                at: value.location.x - plotFrame.minX,
+                                                proxy: proxy,
+                                                points: plottedPoints
+                                            )
+                                        }
+                                        .onEnded { _ in
+                                            withAnimation(.easeOut(duration: 0.16)) {
+                                                inspectedPoint = nil
+                                            }
+                                        }
+                                )
+
+                            if let inspectedPoint,
+                               let plotFrame,
+                               let pointX = proxy.position(forX: inspectedPoint.date) {
+                                muscleMassInspectorLabel(for: inspectedPoint)
+                                    .fixedSize()
+                                    .position(
+                                        x: min(max(plotFrame.minX + pointX, plotFrame.minX + 56), plotFrame.maxX - 56),
+                                        y: plotFrame.minY + 26
+                                    )
+                                    .transition(.opacity.combined(with: .scale(scale: 0.94)))
+                            }
+                        }
+                    }
+                }
+                .animation(.snappy(duration: 0.16), value: inspectedPoint?.date)
+            }
+        }
+        .padding()
+        .progressCardStyle()
+    }
+
+    /// Same plotting policy as WeightChartSection / BodyFatChartSection.
+    private var plottedPoints: [TrendPoint] {
+        downsampled(sortedEntries.map { TrendPoint(date: $0.date, value: displayMass($0.muscleMassKg)) })
+    }
+
+    private var showsPointMarks: Bool { plottedPoints.count <= 31 }
+
+    private var xAxis: TrendXAxis {
+        TrendXAxis(first: sortedEntries.first?.date, last: sortedEntries.last?.date)
+    }
+
+    private var muscleMassYDomain: ClosedRange<Double> {
+        let values = entries.map { displayMass($0.muscleMassKg) }
+        guard let minV = values.min(), let maxV = values.max() else { return 0...100 }
+        let padding = max((maxV - minV) * 0.15, 1)
+        return max(0, minV - padding)...(maxV + padding)
+    }
+
+    private var sortedEntries: [BodyCompositionEntry] {
+        entries.sorted { $0.date < $1.date }
+    }
+
+    private var netMuscleMassChange: Double {
+        guard let first = sortedEntries.first,
+              let last = sortedEntries.last else { return 0 }
+        return displayMass(last.muscleMassKg) - displayMass(first.muscleMassKg)
+    }
+
+    private var averageMuscleMass: Double {
+        let values = sortedEntries.map { displayMass($0.muscleMassKg) }
+        guard !values.isEmpty else { return 0 }
+        return values.reduce(0, +) / Double(values.count)
+    }
+
+    private var formattedMuscleMassChange: String {
+        let sign = netMuscleMassChange > 0 ? "+" : ""
+        return String(format: "%@%.1f %@", sign, netMuscleMassChange, unit)
+    }
+
+    private var formattedAverageMuscleMass: String {
+        String(format: "%.1f %@", averageMuscleMass, unit)
+    }
+
+    private func inspectMuscleMass(at plotX: CGFloat, proxy: ChartProxy, points: [TrendPoint]) {
+        guard let date: Date = proxy.value(atX: plotX), !points.isEmpty else { return }
+        let nearest = points.min {
+            abs($0.date.timeIntervalSince(date)) < abs($1.date.timeIntervalSince(date))
+        }
+        guard let nearest, nearest != inspectedPoint else { return }
+
+        inspectedPoint = nearest
+        AppHaptics.selection()
+    }
+
+    @ViewBuilder
+    private func muscleMassInspectorLabel(for point: TrendPoint) -> some View {
+        VStack(spacing: 1) {
+            Text(point.date.formatted(date: .abbreviated, time: .omitted))
+                .font(.system(.caption2, design: .rounded, weight: .medium))
+                .foregroundStyle(.secondary)
+            Text(String(format: "%.1f %@", point.value, unit))
+                .font(.system(.subheadline, design: .rounded, weight: .bold))
+                .foregroundStyle(.primary)
+        }
+        .padding(.horizontal, 10)
+        .padding(.vertical, 6)
+        .background(.ultraThinMaterial, in: RoundedRectangle(cornerRadius: 10, style: .continuous))
+        .overlay {
+            RoundedRectangle(cornerRadius: 10, style: .continuous)
+                .stroke(AppColors.calorie.opacity(0.22), lineWidth: 0.75)
+        }
+        .shadow(color: .black.opacity(0.12), radius: 8, y: 3)
+    }
+}
+
+// MARK: - Log Muscle Mass Sheet
+
+/// Whole + decimal wheel picker for muscle-mass logs, mirroring LogWeightSheet
+/// (same kg/lbs unit toggle, same mid-edit conversion behaviour) with a
+/// narrower wheel range suited to muscle mass rather than total body weight.
+struct LogMuscleMassSheet: View {
+    @Environment(\.dismiss) private var dismiss
+    @AppStorage("weightUnit") private var weightUnitRaw = "lbs"
+    let currentMuscleMassKg: Double
+    /// Muscle mass (kg) and when it was measured.
+    let onSave: (Double, Date) -> Void
+
+    @State private var wholeNumber: Int
+    @State private var decimal: Int
+    @State private var day = Date()
+
+    init(currentMuscleMassKg: Double, onSave: @escaping (Double, Date) -> Void) {
+        self.currentMuscleMassKg = currentMuscleMassKg
+        self.onSave = onSave
+        // Respect @AppStorage at the time the sheet is created, and clamp the
+        // seed into the wheel's rows so the selection always exists.
+        let metric = UserDefaults.standard.string(forKey: "weightUnit") == "kg"
+        let rawDisplay = metric ? currentMuscleMassKg : currentMuscleMassKg * 2.20462
+        let bounds = metric ? 10.0...120.0 : 22.0...264.0
+        let displayValue = min(bounds.upperBound, max(bounds.lowerBound, rawDisplay))
+        let whole = Int(displayValue)
+        let dec = min(9, max(0, Int((displayValue - Double(whole)) * 10 + 0.5)))
+        _wholeNumber = State(initialValue: whole)
+        _decimal = State(initialValue: dec)
+    }
+
+    private var useMetric: Bool { weightUnitRaw == "kg" }
+
+    private var selectedValue: Double {
+        Double(wholeNumber) + Double(decimal) / 10.0
+    }
+
+    private var selectedKg: Double {
+        useMetric ? selectedValue : selectedValue / 2.20462
+    }
+
+    private var unit: String { useMetric ? "kg" : "lbs" }
+    private var wholeRange: ClosedRange<Int> { useMetric ? 10...120 : 22...264 }
+
+    var body: some View {
+        NavigationStack {
+            VStack(spacing: 16) {
+                Text("Log Muscle Mass")
+                    .font(.system(.title2, design: .rounded, weight: .bold))
+
+                Picker("Unit", selection: $weightUnitRaw) {
+                    Text("kg").tag("kg")
+                    Text("lbs").tag("lbs")
+                }
+                .pickerStyle(.segmented)
+                .padding(.horizontal, 24)
+                .onChange(of: weightUnitRaw) { _, newValue in
+                    // Convert the currently selected value so toggling mid-edit keeps it,
+                    // clamped into the destination wheel's rows (10...120 kg / 22...264 lbs)
+                    // so the selection never lands on a tag the wheel doesn't offer.
+                    let value = Double(wholeNumber) + Double(decimal) / 10.0
+                    let converted = newValue == "kg" ? value / 2.20462 : value * 2.20462
+                    let bounds = newValue == "kg" ? 10.0...120.0 : 22.0...264.0
+                    let clamped = min(bounds.upperBound, max(bounds.lowerBound, converted))
+                    let whole = Int(clamped)
+                    wholeNumber = whole
+                    decimal = min(9, max(0, Int((clamped - Double(whole)) * 10 + 0.5)))
+                }
+
+                HStack(spacing: 0) {
+                    Picker("Whole", selection: $wholeNumber) {
+                        ForEach(wholeRange, id: \.self) { num in
+                            Text("\(num)").tag(num)
+                                .font(.system(.title2, design: .rounded, weight: .medium))
+                        }
+                    }
+                    .pickerStyle(.wheel)
+                    .frame(width: 100)
+                    .clipped()
+
+                    Text(".")
+                        .font(.system(size: 36, weight: .bold, design: .rounded))
+                        .offset(y: -1)
+
+                    Picker("Decimal", selection: $decimal) {
+                        ForEach(0...9, id: \.self) { num in
+                            Text("\(num)").tag(num)
+                                .font(.system(.title2, design: .rounded, weight: .medium))
+                        }
+                    }
+                    .pickerStyle(.wheel)
+                    .frame(width: 70)
+                    .clipped()
+
+                    Text(unit)
+                        .font(.system(.title3, design: .rounded))
+                        .foregroundStyle(.secondary)
+                        .padding(.leading, 4)
+                }
+
+                DatePicker("Date", selection: $day, in: ...Date(), displayedComponents: .date)
+                    .tint(AppColors.calorie)
+                    .padding(.horizontal, 24)
+
+                Button {
+                    onSave(selectedKg, VoiceAssistantParsing.logDate(day: day, time: nil, defaultDay: day))
+                    dismiss()
+                } label: {
+                    Text("Save")
+                        .font(.system(.headline, design: .rounded, weight: .semibold))
+                        .frame(maxWidth: .infinity)
+                        .padding(.vertical, 14)
+                        .background(
+                            LinearGradient(colors: AppColors.calorieGradient, startPoint: .leading, endPoint: .trailing)
+                        )
+                        .foregroundStyle(.white)
+                        .clipShape(RoundedRectangle(cornerRadius: 14))
+                }
+                .padding(.horizontal, 24)
+
+                Spacer()
+            }
+            .padding(.top, 24)
+            .toolbar {
+                ToolbarItem(placement: .cancellationAction) {
+                    Button("Cancel") { dismiss() }
+                }
+            }
+        }
+        .presentationDetents([.medium])
+    }
+}
+
+// MARK: - Muscle Mass History (link + full list, mirroring Body Fat History)
+
+struct MuscleMassHistoryLink: View {
+    let totalCount: Int
+    let onTap: () -> Void
+
+    var body: some View {
+        Button(action: onTap) {
+            HStack(spacing: 12) {
+                Image(systemName: "list.bullet.rectangle")
+                    .font(.system(size: 16, weight: .medium))
+                    .foregroundStyle(AppColors.calorie)
+                    .frame(width: 28, height: 28)
+                VStack(alignment: .leading, spacing: 2) {
+                    Text("Muscle Mass History")
+                        .font(.system(.body, design: .rounded, weight: .medium))
+                        .foregroundStyle(.primary)
+                    Text(ProgressHistoryCountText.localized(totalCount))
+                        .font(.system(.caption, design: .rounded))
+                        .foregroundStyle(.secondary)
+                }
+                Spacer()
+                Image(systemName: "chevron.right")
+                    .font(.system(size: 13, weight: .semibold))
+                    .foregroundStyle(.tertiary)
+            }
+            .padding(.vertical, 12)
+            .padding(.horizontal, 14)
+            .progressCardStyle(cornerRadius: 18)
+        }
+        .buttonStyle(.plain)
+    }
+}
+
+struct AllMuscleMassHistoryView: View {
+    let entries: [BodyCompositionEntry]
+    let useMetric: Bool
+    let onDelete: (BodyCompositionEntry) -> Void
+
+    @Environment(\.dismiss) private var dismiss
+    @State private var pendingDeletion: BodyCompositionEntry?
+    // Local mirror so the list updates immediately after deletion without needing the parent to re-bind.
+    @State private var visibleEntries: [BodyCompositionEntry] = []
+
+    var body: some View {
+        NavigationStack {
+            List {
+                ForEach(visibleEntries) { entry in
+                    HStack {
+                        VStack(alignment: .leading, spacing: 2) {
+                            Text(displayWeight(entry.muscleMassKg, useMetric: useMetric))
+                                .font(.system(.body, design: .rounded, weight: .medium))
+                            Text(weightHistoryFormatter.string(from: entry.date))
+                                .font(.system(.caption, design: .rounded))
+                                .foregroundStyle(.secondary)
+                        }
+                        Spacer()
+                    }
+                    .swipeActions(edge: .trailing) {
+                        Button(role: .destructive) {
+                            pendingDeletion = entry
+                        } label: {
+                            Label("Delete", systemImage: "trash")
+                        }
+                    }
+                }
+            }
+            .listStyle(.insetGrouped)
+            .navigationTitle("Muscle Mass History")
+            .navigationBarTitleDisplayMode(.inline)
+            .toolbar {
+                ToolbarItem(placement: .confirmationAction) {
+                    Button("Done") { dismiss() }
+                }
+            }
+        }
+        .onAppear { visibleEntries = entries }
+        .alert("Delete Muscle Mass Entry", isPresented: Binding(
+            get: { pendingDeletion != nil },
+            set: { if !$0 { pendingDeletion = nil } }
+        )) {
+            Button("Cancel", role: .cancel) { pendingDeletion = nil }
+            Button("Delete", role: .destructive) {
+                if let entry = pendingDeletion {
+                    visibleEntries.removeAll { $0.id == entry.id }
+                    onDelete(entry)
+                }
+                pendingDeletion = nil
+            }
+        } message: {
+            if let entry = pendingDeletion {
+                Text("Remove \(weightHistoryFormatter.string(from: entry.date))'s entry of \(displayWeight(entry.muscleMassKg, useMetric: useMetric))?")
+            }
+        }
+    }
+}
+
+// MARK: - Circumference Chart Section (Waist / Hips)
+
+/// Trend chart for one BodyMeasurement site, fed by the existing
+/// BodyMeasurementStore snapshots (logging still happens in Settings →
+/// Body Measurements; this is read-only). Values are stored in cm and shown
+/// in the user's length unit, mirroring BodyMeasurementsDetailView.
+struct CircumferenceChartSection: View {
+    let title: LocalizedStringKey
+    let entries: [BodyMeasurement]
+    let site: BodyMeasurement.Site
+    let emptyMessage: LocalizedStringKey
+    @AppStorage("heightUnit") private var heightUnitRaw = "ftin"
+    @State private var inspectedPoint: TrendPoint?
+
+    private var useMetric: Bool { heightUnitRaw == "cm" }
+
+    private func displayLengthValue(_ cm: Double) -> Double {
+        useMetric ? cm : cm / 2.54
+    }
+
+    private var unit: String { useMetric ? "cm" : "in" }
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 12) {
+            Text(title)
+                .font(.system(.headline, design: .rounded, weight: .semibold))
+
+            if plottedPoints.isEmpty {
+                ProgressMetricEmptyState(emptyMessage)
+            } else {
+                HStack(spacing: 8) {
+                    if let current = sortedPoints.last {
+                        StatBadge(label: "Current", value: String(format: "%.1f %@", current.value, unit))
+                    }
+                    StatBadge(label: "Net Change", value: formattedCircumferenceChange)
+                    StatBadge(label: "Average", value: formattedAverageCircumference)
+                }
+
+                Chart {
+                    ForEach(plottedPoints) { point in
+                        AreaMark(
+                            x: .value("Date", point.date, unit: .day),
+                            yStart: .value("Visible range minimum", circumferenceYDomain.lowerBound),
+                            yEnd: .value("Circumference", point.value)
+                        )
+                        .foregroundStyle(
+                            LinearGradient(
+                                colors: [AppColors.calorie.opacity(0.12), AppColors.calorie.opacity(0.01)],
+                                startPoint: .top,
+                                endPoint: .bottom
+                            )
+                        )
+                        .interpolationMethod(.catmullRom)
+
+                        LineMark(
+                            x: .value("Date", point.date, unit: .day),
+                            y: .value("Circumference", point.value)
+                        )
+                        .foregroundStyle(AppColors.calorie)
+                        .interpolationMethod(.catmullRom)
+                        .lineStyle(StrokeStyle(lineWidth: 2.5, lineCap: .round, lineJoin: .round))
+
+                        if showsPointMarks {
+                            PointMark(
+                                x: .value("Date", point.date, unit: .day),
+                                y: .value("Circumference", point.value)
+                            )
+                            .foregroundStyle(AppColors.calorie)
+                            .symbolSize(38)
+                        }
+                    }
+
+                    if let inspectedPoint {
+                        RuleMark(x: .value("Selected date", inspectedPoint.date))
+                            .foregroundStyle(AppColors.calorie.opacity(0.6))
+                            .lineStyle(StrokeStyle(lineWidth: 1.25, dash: [3, 3]))
+
+                        PointMark(
+                            x: .value("Selected date", inspectedPoint.date, unit: .day),
+                            y: .value("Selected circumference", inspectedPoint.value)
+                        )
+                        .foregroundStyle(.primary)
+                        .symbolSize(115)
+
+                        PointMark(
+                            x: .value("Selected date", inspectedPoint.date, unit: .day),
+                            y: .value("Selected circumference", inspectedPoint.value)
+                        )
+                        .foregroundStyle(AppColors.calorie)
+                        .symbolSize(52)
+                    }
+                }
+                .chartYScale(domain: circumferenceYDomain)
+                .chartXAxis {
+                    AxisMarks(values: .stride(by: .day, count: xAxis.strideDays)) { _ in
+                        AxisGridLine(stroke: StrokeStyle(lineWidth: 0.6, dash: [3, 4]))
+                            .foregroundStyle(Color.primary.opacity(0.11))
+                        AxisValueLabel(format: xAxis.labelFormat)
+                            .foregroundStyle(Color.secondary)
+                    }
+                }
+                .chartYAxis {
+                    AxisMarks(position: .trailing, values: .automatic(desiredCount: 5)) {
+                        AxisGridLine(stroke: StrokeStyle(lineWidth: 0.6))
+                            .foregroundStyle(Color.primary.opacity(0.10))
+                        AxisValueLabel()
+                            .foregroundStyle(Color.secondary)
+                    }
+                }
+                .chartPlotStyle { plotArea in
+                    plotArea.background(
+                        AppColors.calorie.opacity(0.025),
+                        in: RoundedRectangle(cornerRadius: 10, style: .continuous)
+                    )
+                }
+                .frame(height: 190)
+                .clipped()
+                .chartOverlay { proxy in
+                    GeometryReader { geometry in
+                        let plotFrame = proxy.plotFrame.map { geometry[$0] }
+
+                        ZStack(alignment: .topLeading) {
+                            Color.clear
+                                .contentShape(Rectangle())
+                                .simultaneousGesture(
+                                    DragGesture(minimumDistance: 6)
+                                        .onChanged { value in
+                                            guard abs(value.translation.width) > abs(value.translation.height),
+                                                  let plotFrame else { return }
+                                            inspectCircumference(
+                                                at: value.location.x - plotFrame.minX,
+                                                proxy: proxy,
+                                                points: plottedPoints
+                                            )
+                                        }
+                                        .onEnded { _ in
+                                            withAnimation(.easeOut(duration: 0.16)) {
+                                                inspectedPoint = nil
+                                            }
+                                        }
+                                )
+
+                            if let inspectedPoint,
+                               let plotFrame,
+                               let pointX = proxy.position(forX: inspectedPoint.date) {
+                                circumferenceInspectorLabel(for: inspectedPoint)
+                                    .fixedSize()
+                                    .position(
+                                        x: min(max(plotFrame.minX + pointX, plotFrame.minX + 56), plotFrame.maxX - 56),
+                                        y: plotFrame.minY + 26
+                                    )
+                                    .transition(.opacity.combined(with: .scale(scale: 0.94)))
+                            }
+                        }
+                    }
+                }
+                .animation(.snappy(duration: 0.16), value: inspectedPoint?.date)
+            }
+        }
+        .padding()
+        .progressCardStyle()
+    }
+
+    /// Raw readings for this site only (snapshots that never logged it are
+    /// skipped), date-sorted before downsampling like the other trend charts.
+    private var sortedPoints: [TrendPoint] {
+        entries
+            .compactMap { entry in
+                entry.value(for: site).map { TrendPoint(date: entry.date, value: displayLengthValue($0)) }
+            }
+            .sorted { $0.date < $1.date }
+    }
+
+    private var plottedPoints: [TrendPoint] {
+        downsampled(sortedPoints)
+    }
+
+    private var showsPointMarks: Bool { plottedPoints.count <= 31 }
+
+    private var xAxis: TrendXAxis {
+        TrendXAxis(first: sortedPoints.first?.date, last: sortedPoints.last?.date)
+    }
+
+    private var circumferenceYDomain: ClosedRange<Double> {
+        let values = sortedPoints.map { $0.value }
+        guard let minV = values.min(), let maxV = values.max() else { return 0...100 }
+        let padding = max((maxV - minV) * 0.15, 1)
+        return max(0, minV - padding)...(maxV + padding)
+    }
+
+    private var netCircumferenceChange: Double {
+        guard let first = sortedPoints.first,
+              let last = sortedPoints.last else { return 0 }
+        return last.value - first.value
+    }
+
+    private var averageCircumference: Double {
+        let values = sortedPoints.map { $0.value }
+        guard !values.isEmpty else { return 0 }
+        return values.reduce(0, +) / Double(values.count)
+    }
+
+    private var formattedCircumferenceChange: String {
+        let sign = netCircumferenceChange > 0 ? "+" : ""
+        return String(format: "%@%.1f %@", sign, netCircumferenceChange, unit)
+    }
+
+    private var formattedAverageCircumference: String {
+        String(format: "%.1f %@", averageCircumference, unit)
+    }
+
+    private func inspectCircumference(at plotX: CGFloat, proxy: ChartProxy, points: [TrendPoint]) {
+        guard let date: Date = proxy.value(atX: plotX), !points.isEmpty else { return }
+        let nearest = points.min {
+            abs($0.date.timeIntervalSince(date)) < abs($1.date.timeIntervalSince(date))
+        }
+        guard let nearest, nearest != inspectedPoint else { return }
+
+        inspectedPoint = nearest
+        AppHaptics.selection()
+    }
+
+    @ViewBuilder
+    private func circumferenceInspectorLabel(for point: TrendPoint) -> some View {
+        VStack(spacing: 1) {
+            Text(point.date.formatted(date: .abbreviated, time: .omitted))
+                .font(.system(.caption2, design: .rounded, weight: .medium))
+                .foregroundStyle(.secondary)
+            Text(String(format: "%.1f %@", point.value, unit))
+                .font(.system(.subheadline, design: .rounded, weight: .bold))
+                .foregroundStyle(.primary)
+        }
+        .padding(.horizontal, 10)
+        .padding(.vertical, 6)
+        .background(.ultraThinMaterial, in: RoundedRectangle(cornerRadius: 10, style: .continuous))
+        .overlay {
+            RoundedRectangle(cornerRadius: 10, style: .continuous)
+                .stroke(AppColors.calorie.opacity(0.22), lineWidth: 0.75)
+        }
+        .shadow(color: .black.opacity(0.12), radius: 8, y: 3)
+    }
+}
